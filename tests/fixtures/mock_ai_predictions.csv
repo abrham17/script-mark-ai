@@ -1,0 +1,10 @@
+sample_id,question_id,text_source,norm_mode,scorer,pred_score_norm,pred_concepts_json,evidence_json
+Q01_S002,Q01,gt_text,meaning_preserving,lexical_tfidf_word,0.28,"{}","{""cosine"": 0.28}"
+Q01_S002,Q01,gt_text,meaning_preserving,semantic_minilm,0.89,"{}","{""cosine"": 0.89}"
+Q01_S002,Q01,gt_text,meaning_preserving,semantic_rubric_minilm,0.93,"{""Q01_C1"": 1, ""Q01_C2"": 1, ""Q01_C3"": 1}","{""semantic"": 0.89, ""rubric"": 1.0}"
+Q01_S002,Q01,ocr_raw_tesseract,meaning_preserving,semantic_rubric_minilm,0.61,"{""Q01_C1"": 1, ""Q01_C2"": 1, ""Q01_C3"": 0}","{""semantic"": 0.52, ""rubric"": 0.70}"
+Q01_S002,Q01,ocr_prep_tesseract,meaning_preserving,semantic_rubric_minilm,0.92,"{""Q01_C1"": 1, ""Q01_C2"": 1, ""Q01_C3"": 1}","{""semantic"": 0.88, ""rubric"": 1.0}"
+Q01_S004,Q01,gt_text,meaning_preserving,semantic_rubric_minilm,0.12,"{""Q01_C1"": 0, ""Q01_C2"": 0, ""Q01_C3"": 0}","{""semantic"": 0.30, ""rubric"": 0.0}"
+Q01_S004,Q01,gt_text,naive,semantic_rubric_minilm,0.48,"{""Q01_C1"": 1, ""Q01_C2"": 0, ""Q01_C3"": 0}","{""semantic"": 0.67, ""rubric"": 0.35}"
+Q02_S002,Q02,gt_text,meaning_preserving,semantic_rubric_minilm,0.10,"{""Q02_C1"": 0, ""Q02_C2"": 0, ""Q02_C3"": 0}","{""semantic"": 0.25, ""rubric"": 0.0}"
+Q02_S002,Q02,ocr_raw_tesseract,meaning_preserving,semantic_rubric_minilm,0.42,"{""Q02_C1"": 1, ""Q02_C2"": 0, ""Q02_C3"": 0}","{""semantic"": 0.45, ""rubric"": 0.40}"
