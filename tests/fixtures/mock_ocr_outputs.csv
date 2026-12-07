@@ -1,0 +1,11 @@
+sample_id,engine,image_condition,recognized_text,latency_ms
+Q01_S001,tesseract,raw,"Page tables map virtua1 addresses to physica1 frames. If referenced page is in physical memory, a page fau1t occurs and OS loads it from disk.",42.5
+Q01_S001,tesseract,preprocessed,"Page tables map virtual addresses to physical frames. If a referenced page is not in physical memory, a page fault occurs and the OS loads it from disk then restarts the instruction.",58.1
+Q01_S002,tesseract,raw,"Virtua1-to-RAM trans1ation relies on page tables. Whenever accessed page resides outside memory, exception fires.",40.0
+Q01_S002,tesseract,preprocessed,"Virtual-to-RAM translation relies on page tables. Whenever an accessed page resides outside main memory, an exception fires so the operating system fetches the block from storage and resumes.",55.4
+Q01_S003,trocr_handwritten,raw,"Page tables convert virtual addresses into physical frames, and a page fault happens if needed page missing from RAM.",190.2
+Q01_S003,trocr_handwritten,preprocessed,"Page tables convert virtual addresses into physical frames, and a page fault happens if the needed page is missing from RAM.",205.7
+Q01_S004,tesseract,raw,"Page tables map virtual addresses to physical memory, and a page fault means the requested page is already stored in RAM.",41.8
+Q01_S004,tesseract,preprocessed,"Page tables do not map virtual addresses to physical memory, and a page fault means the requested page is already stored in RAM.",57.0
+Q02_S001,trocr_handwritten,preprocessed,"The sequence must already be ordered. Every step discards half the candidate elements after checking the midpoint, so at most log2(n) probes are needed.",198.4
+Q02_S002,tesseract,raw,"Binary search require array to be sorted; it scans half elements in O(n) time.",39.1

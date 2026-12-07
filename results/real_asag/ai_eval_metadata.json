@@ -1,0 +1,50 @@
+{
+  "annotations": "data/real_asag/annotations.csv",
+  "concept_agreement_status": "unavailable",
+  "human_agreement": {
+    "exact_agreement_rate": 0.6225252969643643,
+    "mae_marks": 0.7010558732952046,
+    "mae_norm": 0.14021117465904093,
+    "max_disagreement_norm": 1.0,
+    "n": 2273,
+    "pearson_r": 0.5429068849699449,
+    "spearman_rho": 0.5545067093034791,
+    "within_0_10_rate": 0.6247250329960404
+  },
+  "n_eval_samples": 1684,
+  "n_prediction_rows": 235760,
+  "norm_modes": [
+    "meaning_preserving",
+    "naive"
+  ],
+  "notes": [
+    "All tests are two-sided paired Wilcoxon signed-rank with Holm adjustment.",
+    "Metrics on n<3 samples report empty correlations rather than a meaningless coefficient."
+  ],
+  "predictions": "results/real_asag/ai_predictions.csv",
+  "primary_scorer_for_calibration": "semantic_rubric_minilm",
+  "scorers": [
+    "lexical_jaccard",
+    "lexical_tfidf_char",
+    "lexical_tfidf_word",
+    "rubric_only_minilm",
+    "semantic_bge_small",
+    "semantic_lsa_svd",
+    "semantic_minilm",
+    "semantic_rubric_minilm",
+    "supervised_gbr",
+    "supervised_ridge"
+  ],
+  "seed": 42,
+  "split": "test",
+  "text_sources": [
+    "gt_text",
+    "ocr_prep_binary_iam_tesseract",
+    "ocr_prep_binary_iam_trocr_handwritten",
+    "ocr_prep_gray_iam_trocr_handwritten",
+    "ocr_raw_iam_rapidocr",
+    "ocr_raw_iam_tesseract",
+    "ocr_raw_iam_trocr_handwritten"
+  ],
+  "track": "4-grader-eval"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "question_id": "Q01",
+    "subject": "Operating Systems",
+    "question_text": "Explain why virtual memory uses page tables and what happens during a page fault.",
+    "max_marks": 5.0,
+    "model_answer": "Page tables map virtual addresses to physical frames. When a referenced page is not in physical memory, a page fault trap occurs, and the OS loads the missing page from disk before restarting the instruction.",
+    "rubric_concepts": [
+      {
+        "concept_id": "Q01_C1",
+        "description": "Maps virtual addresses to physical memory frames",
+        "weight": 0.35
+      },
+      {
+        "concept_id": "Q01_C2",
+        "description": "Page fault triggers when the requested page is not currently in RAM",
+        "weight": 0.35
+      },
+      {
+        "concept_id": "Q01_C3",
+        "description": "Operating system loads the page from secondary storage and resumes execution",
+        "weight": 0.30
+      }
+    ]
+  },
+  {
+    "question_id": "Q02",
+    "subject": "Algorithms",
+    "question_text": "State the precondition for binary search and explain why its worst-case time complexity is O(log n).",
+    "max_marks": 4.0,
+    "model_answer": "Binary search requires the input array to be sorted. Because each comparison eliminates half of the remaining search interval, the array size halves repeatedly, giving O(log n) worst-case time complexity.",
+    "rubric_concepts": [
+      {
+        "concept_id": "Q02_C1",
+        "description": "Input array or list must be sorted beforehand",
+        "weight": 0.40
+      },
+      {
+        "concept_id": "Q02_C2",
+        "description": "Each comparison halves the remaining search space",
+        "weight": 0.35
+      },
+      {
+        "concept_id": "Q02_C3",
+        "description": "Repeated halving leads to O(log n) worst-case steps",
+        "weight": 0.25
+      }
+    ]
+  }
+]

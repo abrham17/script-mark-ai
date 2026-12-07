@@ -1,0 +1,141 @@
+sample_id,engine,image_condition,recognized_text,latency_ms
+Q01_S001,rapidocr,preprocessed,"Page tables map virtual addresses to physical frames. If a referenced poge Is rot in
+physical memory. a page fault occurs and the Os loads it from disk then restarts the
+Instruction.",1623.099
+Q01_S001,rapidocr,raw,"Page tables map virtual addresses to physical frames. If a referenced page is not in
+physical memory,a page fault occurs and the Os loads it from disk then restarts the
+instruction.",1975.58
+Q01_S001,tesseract,preprocessed,"Page tables map virtual addresses to physical frames. If a referenced page Is not in
+physical memory, a page fault occurs and the OS loads It from disk then restarts the
+Instruction.
+\",495.071
+Q01_S001,tesseract,raw,"Page tables map virtual addresses to physical frames. If a referenced page is not in
+physical memory, a page fault occurs and the OS loads it from disk then restarts the
+instruction.",959.018
+Q01_S001,trocr_handwritten,preprocessed,"Pope tables may virtual addresses to physical frames . It are referenced pages not in
+physical memory , a page fault occurs and the OS loads if from disk then restarts the",2705.02
+Q01_S001,trocr_handwritten,raw,a b c d e f g h,1044.122
+Q01_S002,rapidocr,preprocessed,"Vlrtuai-to-RAM transiation relies or page tabies. Wherever an accessed page resides
+Outs!de maln memory. an exceptlon Ares so the operating system fetches the block from
+storoge and resumes.",1935.282
+Q01_S002,rapidocr,raw,"Virtual-to-RAM translation relies on page tables.Whenever an accessed page resides
+outside mainmemory,an exception fires so the operating system fetches the block from
+storageandresumes.",4383.232
+Q01_S002,tesseract,preprocessed,"Virtual-to-RAM translation relies on page tables. Whenever an accessed page resides
+outside main memory, an exception fires so the operating system fetches the block from
+storage and resumes.",1105.894
+Q01_S002,tesseract,raw,"Virtual-to-RAM translation relies on page tables. Whenever an accessed page resides
+outside main memory, an exception fires so the operating system fetches the block from
+storage and resumes.",1968.482
+Q01_S002,trocr_handwritten,preprocessed,"Virtual to-AAN translation relies on page tables . Whenever an accessed page resides
+outside main memory , an exception free to the operating system latch the black iron",1635.459
+Q01_S002,trocr_handwritten,raw,was a small,800.23
+Q01_S003,rapidocr,preprocessed,"Page tables convert virtual oddresses into physicai frames. and a page fauit happens if the
+needed page is mlssing from RAM.",1457.738
+Q01_S003,rapidocr,raw,"Page tables convert virtual addresses into physical frames, and a page fault happens if the
+needed page ismissing from RAm.",1454.507
+Q01_S003,tesseract,preprocessed,"Page tables convert virtual oddresses into physical frames, and a page fault happens if the
+needed page is missing from RAM.",533.478
+Q01_S003,tesseract,raw,"ARR Ons Bao oe oS :      7
+ee ee    Z     ee
+emer Se oo  Se ae See    MASS 3 pe: —    |
+Sed oo oe ae fault ho ee    :
+ase oo am an  pe es —      |
+te ee oe So Beer re   ve ae oe eo
+ee . ic a oe
+a     virtual qmeden: — co a .
+:     invert  8      oe i  ee — i oe    |
+Page tables  is missing { bank a. oo a eo o
+“ i oe oo
+a oo ee 8  oo
+ee oo oe oe ee Se ee oo gee oo So   a
+Pees  eo oe a ee  a
+oo es oo a oo 7
+e    f    ee ees   sce. oe aoe ao ae ee ee he — a a   :
+oe ee ee ee oe 3
+oo     eo a a.  —  -
+Beas          na    ere ae es Pe ae  ee ee a
+ee oo a oe |
+ee a a oe 4
+:          Co ee a 7. -
+:    ae ee Fe -
+Lo oo ce co i
+ae  ae. ape oo —",5506.782
+Q01_S003,trocr_handwritten,preprocessed,"Page tables conventional addresses in top-traditional frames , and a page fault happens it the
+needed goods missing them .",1379.186
+Q01_S003,trocr_handwritten,raw,a b c d e f g h. It is a small time of the interest of the,891.615
+Q01_S004,rapidocr,preprocessed,"Page tables do not map virtuai addresses to physical memory. and a page fault means the
+requested page Is aiready stored In RAM.",1321.181
+Q01_S004,rapidocr,raw,"Page tables do not map virtual addresses to physical memory, and a page fault means the
+requested page is already stored inRAM.",1447.159
+Q01_S004,tesseract,preprocessed,"Page tables do not map virtual addresses to physical memory, and a page fault means the
+requested page fs already stored in RAM.",571.798
+Q01_S004,tesseract,raw,"1d      aN eee Rea Cm ee ane Sc ot as Pacer Ia ese rake ors cn meh CS ee GY a.    a
+——— DF,r—™—“‘“‘“CRSC*‘“CCSC
+eee rr—eee—_ ieee
+ee eee ere ne ee
+is       storedinRAM, =
+page              OG TN
+a rtr—r—“‘“‘<®SRRC;C:CCsiC iC OC tt
+SE    Ren:
+.   5
+ee ee a eee Re
+:     pee ee Slee ee I a eae
+ee Mi     ee
+oee,r,rr——— eee
+isin Sines     Bee ee ere Or bee os es
+SS ,rrrrr—~<“—~s~s~s~s~*~—~—~—~—~—~—”—~—~—~—~—~—”—~—~—~—~—~—~”:—
+,rrr”—“‘—i—siOOrssa
+a oo
+;     2 ee hr        ;",5829.425
+Q01_S004,trocr_handwritten,preprocessed,"Page tables demonstrated address to physical memory , and a race fault means the
+reversed back is already successful .",1220.435
+Q01_S004,trocr_handwritten,raw,a man who was still said that he was said that he was,742.2
+Q02_S001,rapidocr,preprocessed,"The sequence must already be ordered. Every step discards half the candidate elements
+after checking the midpoint, so ot most log2(n) probes are needed.",1287.6
+Q02_S001,rapidocr,raw,"The sequence must already be ordered. Every step discards half the candidate elements
+after checking the midpoint, so at most log2(n) probes are needed.",1300.579
+Q02_S001,tesseract,preprocessed,"The sequence must already be ordered. Every step discards half the candidate elements
+after checking the midpoint, so ot most log2(n) probes are needed.",432.834
+Q02_S001,tesseract,raw,"The sequence must already be ordered. Every step discards half the candidate elements
+after checking the midpoint, so at most log2(n) probes are needed.",997.052
+Q02_S001,trocr_handwritten,preprocessed,"These sequence must already be ordered . Every step discards half the candidate elements
+after checking the midpoint . so it must be fully probes are needed .",1562.648
+Q02_S001,trocr_handwritten,raw,was a successful candidate to establish the federal health health and the immediate minimum,800.755
+Q02_S002,rapidocr,preprocessed,"Binary search does not require the array to be sorted, t scans half the elements in O(n)
+worst-case time.",1373.699
+Q02_S002,rapidocr,raw,"Binary search does not require the array to be sorted;it scans half the elements in O(n)
+worst-casetime.",1388.814
+Q02_S002,tesseract,preprocessed,"Binary search does not require the array to be sorted, It scans half the elements In O(n)            1
+worst-case time.                                                                                                                         :
+i",479.29
+Q02_S002,tesseract,raw,"Peake ae ee <a i Ot a
+Sea 2 eo 2
+- — oo
+ee oF oo LES”) ras tS © oe ee Ca: ee
+oo Sag en he | sor  ea oe — oo
+CL ae ees oe ‘  to Le a. oo
+ce   ev on —-  oo i ee
+Ss,       ey a       arr oe oe ee ee — 8    |
+.    :    oe oo e oo oo a   :
+ae . oo  ee oo scone Se  :
+oo oe : oe oe
+-    SS oo a a
+oo oe ee 8
+Lo  So eee ee 2 oo oe
+ae oe,  ee oe ee ee |
+oF a a oe 2s oe ce oe oe ee Mn
+eee Ses Se ee ee ae  Se ee oo
+i       :     oe ese eas oo  ae a oe oe 2
+E    :       ees oe ee So ee oe a
+:               ee oe See oe oe    6 oS —
+oe    oes oF oe Fe oS
+:     oe a. - — _.      :
+.      ee oe oe a coe oe
+Bee    ee Ger coe oo Bee ee
+.     Pea       Weenie nite fei: oe —. oo . oe
+eke  ae ee 8
+:            ee     en coe ans ee             Le
+7       a   Bes  cits  eos ae ee oe.  :",8309.849
+Q02_S002,trocr_handwritten,preprocessed,"Binary search does not require the arroy to be sorted . It soon shall the elements in Din ,",1013.452
+Q02_S002,trocr_handwritten,raw,a more clear evidence was made the answer to the interest of a small time between the subject of,918.609

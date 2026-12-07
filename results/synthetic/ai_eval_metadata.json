@@ -1,0 +1,50 @@
+{
+  "annotations": "data/synthetic/annotations.csv",
+  "concept_agreement_status": "unavailable",
+  "human_agreement": {
+    "exact_agreement_rate": 0.475,
+    "mae_marks": 0.3,
+    "mae_norm": 0.06812499999999999,
+    "max_disagreement_norm": 0.25,
+    "n": 40,
+    "pearson_r": 0.9742735235291647,
+    "spearman_rho": 0.9007632408784655,
+    "within_0_10_rate": 0.7
+  },
+  "n_eval_samples": 32,
+  "n_prediction_rows": 3840,
+  "norm_modes": [
+    "meaning_preserving",
+    "naive"
+  ],
+  "notes": [
+    "All tests are two-sided paired Wilcoxon signed-rank with Holm adjustment.",
+    "Metrics on n<3 samples report empty correlations rather than a meaningless coefficient."
+  ],
+  "predictions": "results/synthetic/ai_predictions.csv",
+  "primary_scorer_for_calibration": "semantic_rubric_minilm",
+  "scorers": [
+    "cross_encoder_stsb_tinybert",
+    "lexical_jaccard",
+    "lexical_tfidf_char",
+    "lexical_tfidf_word",
+    "rubric_only_minilm",
+    "semantic_bge_small",
+    "semantic_lsa_svd",
+    "semantic_minilm",
+    "semantic_minilm_l12",
+    "semantic_rubric_minilm",
+    "supervised_gbr",
+    "supervised_ridge"
+  ],
+  "seed": 42,
+  "split": "test",
+  "text_sources": [
+    "gt_text",
+    "ocr_prep_rapidocr",
+    "ocr_prep_tesseract",
+    "ocr_raw_rapidocr",
+    "ocr_raw_tesseract"
+  ],
+  "track": "4-grader-eval"
+}

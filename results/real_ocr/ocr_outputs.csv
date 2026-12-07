@@ -1,0 +1,1194 @@
+sample_id,engine,image_condition,recognized_text,latency_ms
+IAM_001,rapidocr,prep_binary,"it
+splendid
+imtirpretatin
+PY加
+Q
+was",4007.641
+IAM_001,rapidocr,prep_gray,"splendid
+intirpretation
+that
+was
+a",4452.544
+IAM_001,rapidocr,raw,"化
+oplendid
+interpretation
+y
+was",4798.043
+IAM_001,tesseract,prep_binary,Jt way a aplindic indeprdlalion ef thet,242.354
+IAM_001,tesseract,prep_gray,"nlrpretabon ef thet
+Te wax a splindi nlrprelahon ef",841.456
+IAM_001,tesseract,raw,"Tt was @ aplindic nbrprctalion, ef thet",6687.84
+IAM_001,trocr_handwritten,prep_binary,It was a splendid imurbrelation of that,3749.43
+IAM_001,trocr_handwritten,prep_gray,It was a splendid interdriculture of that,5176.365
+IAM_001,trocr_handwritten,raw,It was a splendid interpretation of that,7062.659
+IAM_002,rapidocr,prep_binary,"Tnoenty
+Years
+H
+ant- British
+na",4470.5
+IAM_002,rapidocr,prep_gray,"Soenty
+Years
+anti-R
+British
+mas",3385.993
+IAM_002,rapidocr,raw,"Jnoenty
+Years
+British
+mas",3239.379
+IAM_002,tesseract,prep_binary,cheery Uears : anos any - Butah |,1205.891
+IAM_002,tesseract,prep_gray,"Yaw war anil
+sheer",455.258
+IAM_002,tesseract,raw,scr Yeas : way ank- Butah .,367.396
+IAM_002,trocr_handwritten,prep_binary,energy years . was only - British,5275.972
+IAM_002,trocr_handwritten,prep_gray,money years . was able - Dublin .,5156.567
+IAM_002,trocr_handwritten,raw,"Twenty Years "" , was anti-British",3493.342
+IAM_003,rapidocr,prep_binary,"dislocation take itfor
+grauted hhattheGospel
+0m",5464.424
+IAM_003,rapidocr,prep_gray,"dislocatinntakeitforgrautedthattheGospel
+SDm",4916.164
+IAM_003,rapidocr,raw,"dislocationtakeitfor
+grautedthattheGospel
+Was",3946.791
+IAM_003,tesseract,prep_binary,AMislocationdake ttfor grautecol that the Gospel was,5729.534
+IAM_003,tesseract,prep_gray,Aislocahoniake it for grauteol that the Gospel was,456.022
+IAM_003,tesseract,raw,Ais locahon dake it for grauteol that the Gospel nas,2054.524
+IAM_003,trocr_handwritten,prep_binary,dislocation take it for granted that the Nobel was,2345.331
+IAM_003,trocr_handwritten,prep_gray,dislocation take it for granted that the hospital was,4036.897
+IAM_003,trocr_handwritten,raw,dislocation take it for granted that the Gospel was,2842.903
+IAM_004,rapidocr,prep_binary,"Bct fhe
+fext
+inclces",5912.007
+IAM_004,rapidocr,prep_gray,"Bcfhe
+RntisG
+fex",3623.836
+IAM_004,rapidocr,raw,"Bcfe
+Rntish
+fexinclces",5349.761
+IAM_004,tesseract,prep_binary,tigre. (Buf the Roatish text tnclAoc,1040.767
+IAM_004,tesseract,prep_gray,dise Rut thea Katish text taclhcdec,922.902
+IAM_004,tesseract,raw,ise Buf thea Katish text tnclichec,5500.381
+IAM_004,trocr_handwritten,prep_binary,area . But the British text includes,3325.78
+IAM_004,trocr_handwritten,prep_gray,Grace . Isut the British text includes,3700.583
+IAM_004,trocr_handwritten,raw,large . But the British text includes,2709.665
+IAM_005,rapidocr,prep_binary,"the Paradise, the o
+theShanir
+only
+place
+hee",4685.284
+IAM_005,rapidocr,prep_gray,"the Paradise, the
+ehere the Shanin
+hjuo",4921.872
+IAM_005,rapidocr,raw,"fhe Paredise,the
+ehere the Shanin
+only",4745.891
+IAM_005,tesseract,prep_binary,"the. Paradi se, Aho. only  eloace where. the. Shamy",8371.602
+IAM_005,tesseract,prep_gray,the Poradi se the only  glace where the Shamir,3315.546
+IAM_005,tesseract,raw,"the Pa coal <., ho only  glace where the Shamy",5827.653
+IAM_005,trocr_handwritten,prep_binary,the Paradise the only place where the Imamir,3895.782
+IAM_005,trocr_handwritten,prep_gray,the Paradise the only place where the Imamir,2352.767
+IAM_005,trocr_handwritten,raw,"the Paradise , the only place where the Shamir",3574.335
+IAM_006,rapidocr,prep_binary,"tle
+King dou
+Messiaaxic
+Riglteouyress
+weaus",4546.207
+IAM_006,rapidocr,prep_gray,"Hue
+Kingoow
+Riglteougvess
+Messiaanic
+weows
+f",4328.281
+IAM_006,rapidocr,raw,"Hue
+Kingdou
+Messiavic
+Riglteougvess
+weaus",5096.919
+IAM_006,tesseract,prep_binary,waus the Fingdow of Messianic Righteoupess,5456.832
+IAM_006,tesseract,prep_gray,Wau the Find doy of Messi aaric Righteousness,5123.07
+IAM_006,tesseract,raw,acti the King doy of Mess‘ aaric Bight @ouguess:,8513.99
+IAM_006,trocr_handwritten,prep_binary,means the Kingdom of Messianic righteousness,3732.764
+IAM_006,trocr_handwritten,prep_gray,means the kingdom of Messianic nailtellfulness,3836.413
+IAM_006,trocr_handwritten,raw,means the Kingdom of Messianic Righteousness .,6076.568
+IAM_007,rapidocr,prep_binary,"re
+allte dayof",5594.004
+IAM_007,rapidocr,prep_gray,"Ee
+doylimeiall he dayof
+srou",4853.523
+IAM_007,rapidocr,raw,He,3751.567
+IAM_007,tesseract,prep_binary,MELAS dan Ha doyideme 5 afk Who day of,6278.043
+IAM_007,tesseract,prep_gray,meons din He doyttime | afk the days of,2523.375
+IAM_007,tesseract,raw,moons din He doy-Aeme | afl Who days of,4631.718
+IAM_007,trocr_handwritten,prep_binary,"means in the day-time , all the days of",3498.203
+IAM_007,trocr_handwritten,prep_gray,"means in the doubtful , all the days and",3544.419
+IAM_007,trocr_handwritten,raw,means in the day-time ; all the days of,1548.031
+IAM_008,rapidocr,prep_binary,"obow thet
+ur",4821.063
+IAM_008,rapidocr,prep_gray,"dcmptiousarc ashed attheSedcr-evening
+aboudthesesfour",4849.168
+IAM_008,rapidocr,raw,"dcmptiowsarc asked at+heSedcr-evening
+anafs28an+mogo",3611.998
+IAM_008,tesseract,prep_binary,devo tiows avec asked at the Sed ch -evewing obowd these P?four,13936.948
+IAM_008,tesseract,prep_gray,devaptios arc asked at the Sed ch -evewing obowd these P*four,2657.17
+IAM_008,tesseract,raw,Ac var tio ave asked Ast the Sed c¥ -evew ing abo WwW theace 3°L our,5833.947
+IAM_008,trocr_handwritten,prep_binary,"demobilist are asked at the SECT-evenina about these "" "" our",4146.089
+IAM_008,trocr_handwritten,prep_gray,"d'c worbiods are asked at the SECCF-even , na about these "" "" your",5276.82
+IAM_008,trocr_handwritten,raw,"deceptions are asked at the Seder-evening about these "" Your",4175.098
+IAM_009,rapidocr,prep_binary,"either
+for
+the
+sham
+it is
+andmany
+Cp",4044.534
+IAM_009,rapidocr,prep_gray,"either
+the
+shahn
+itis
+and many
+UP",4296.07
+IAM_009,rapidocr,raw,"either
+for
+the
+sham
+itis
+andmahy
+P",5473.488
+IAM_009,tesseract,prep_binary,ue either for the sham tt is 7 ana many,2109.799
+IAM_009,tesseract,prep_gray,up Cither for the Sham it is = Anel many,4630.766
+IAM_009,tesseract,raw,ue Ther for The. Goom 4-15 - ane many,4762.147
+IAM_009,trocr_handwritten,prep_binary,"up either tor the Shahn it is "" and many",5058.308
+IAM_009,trocr_handwritten,prep_gray,"Who either for the shown it is "" chick known",3877.959
+IAM_009,trocr_handwritten,raw,up either for the sham it is - and many,2867.424
+IAM_010,rapidocr,prep_binary,"unh/th
+y0/h
+fa beh
+mhol
+- and
+ar",4600.077
+IAM_010,rapidocr,prep_gray,"unh/th
+mhdl go/ h
+nucemany p chon
+fa hch
+and
+ar",5166.61
+IAM_010,rapidocr,raw,"unh/+h
+go/the
+neclmary pehon
+#ofaheh
+and
+mhol
+ar",4900.935
+IAM_010,tesseract,prep_binary,anh! the rubal gol the neconauy hp chon of a peoh ~ and ay,2174.784
+IAM_010,tesseract,prep_gray,anh! th mural gol the neconary ih pt chin of a freoh EAP SP,2266.199
+IAM_010,tesseract,raw,anh! th mohel gol [he nechneey Ip chow of 4 freah - and ap,1859.073
+IAM_010,trocr_handwritten,prep_binary,until the mind so I've necessarily infection of a fresh - and an,7021.858
+IAM_010,trocr_handwritten,prep_gray,UNMIT IUTU mind you feel necessary in freedom of a Irish - and our,4929.461
+IAM_010,trocr_handwritten,raw,until the mind got the necessary injection of a fresh - and an,7478.423
+IAM_011,rapidocr,prep_binary,"There
+Will
+argu e that
+oy
+be
+wno
+sonne",4831.211
+IAM_011,rapidocr,prep_gray,"There
+will
+arguethat
+may
+da
+who
+sohne",3688.237
+IAM_011,rapidocr,raw,"There
+will
+argue that
+aa
+who
+may
+sohne",4436.459
+IAM_011,tesseract,prep_binary,Vere may be some who will argu & thot,4543.087
+IAM_011,tesseract,prep_gray,nere may be some who will argu & that,2172.712
+IAM_011,tesseract,raw,Where may be some who will argu & that,1949.727
+IAM_011,trocr_handwritten,prep_binary,I here may be some who will argue that,2405.633
+IAM_011,trocr_handwritten,prep_gray,I were may be some who will argue that,3115.774
+IAM_011,trocr_handwritten,raw,There may be some who will argue that,2690.248
+IAM_012,rapidocr,prep_binary,"are very
+foucling
+but
+then
+place
+lace
+does",5018.955
+IAM_012,rapidocr,prep_gray,"fouclung
+but
+Hhen
+place
+very
+lace
+dloes
+ae",5166.618
+IAM_012,rapidocr,raw,"fouclung
+but
+Hhen
+dloes
+Place
+very
+lace
+are",4397.84
+IAM_012,tesseract,prep_binary,Are vary houclung but then lace does place,2370.409
+IAM_012,tesseract,prep_gray,are Viry touclung but Hen lace does plac,2617.297
+IAM_012,tesseract,raw,are ory houclung but Hen lace cloes place,2481.956
+IAM_012,trocr_handwritten,prep_binary,are very touching but then lace does place,2224.083
+IAM_012,trocr_handwritten,prep_gray,are very touching but then lace does hold,3507.708
+IAM_012,trocr_handwritten,raw,are very touching but then lace does place,5060.401
+IAM_013,rapidocr,prep_binary,"Sometimesi
+ancl
+the
+high
+swimming",5434.211
+IAM_013,rapidocr,prep_gray,"Sometimes;
+the
+high
+Swimming
+and",3550.936
+IAM_013,rapidocr,raw,"Sometimes;
+ahdl
+the
+high
+Swimmlng",4359.812
+IAM_013,tesseract,prep_binary,SOmEeNmes j ancl the nigh Swimming },2379.785
+IAM_013,tesseract,prep_gray,SOMENMES; ancl the nigh Swimming ‘,9191.311
+IAM_013,tesseract,raw,SOMENMeES j ancl he high Swimming ;,2698.662
+IAM_013,trocr_handwritten,prep_binary,sometimes : and the high swimming .,1481.805
+IAM_013,trocr_handwritten,prep_gray,sometimes ; and the high swimming .,3790.933
+IAM_013,trocr_handwritten,raw,"sometimes ; and the high swimming ,",2735.8
+IAM_014,rapidocr,prep_binary,"oiso
+plaice
+moving
+before
+nave
+shown",4355.396
+IAM_014,rapidocr,prep_gray,"also
+plaice
+moving
+before
+shown
+nave",4582.894
+IAM_014,rapidocr,raw,"also
+plaice
+moving
+before
+nave
+shown",4675.466
+IAM_014,tesseract,prep_binary,nove also Shown plaice moving before,2359.535
+IAM_014,tesseract,prep_gray,hove ASO Shown = plaice moving before,5871.6
+IAM_014,tesseract,raw,hove Also Shown plaice moving before,2230.368
+IAM_014,trocr_handwritten,prep_binary,have also shown place moving before,2906.021
+IAM_014,trocr_handwritten,prep_gray,have also shown malice moving before,3844.263
+IAM_014,trocr_handwritten,raw,have also shown place moving before,2563.915
+IAM_015,rapidocr,prep_binary,"Vicloma
+Sed
+he bed
+Dee
+mnd",5229.463
+IAM_015,rapidocr,prep_gray,"panenger at
+Viclora
+See
+heled zeer",5588.37
+IAM_015,rapidocr,raw,,4274.771
+IAM_015,tesseract,prep_binary,"A pemingor o# Viderra corel he Aol reer,",1492.458
+IAM_015,tesseract,prep_gray,,498.79
+IAM_015,tesseract,raw,A pempnrapr of Viclorra cared he Doel reer,1820.111
+IAM_015,trocr_handwritten,prep_binary,It beenenaar at Victoria could he had been,3380.709
+IAM_015,trocr_handwritten,prep_gray,U businessman at Victoria Canal the Naval Center,3966.729
+IAM_015,trocr_handwritten,raw,A passenger at Victoria said he had seen,5378.272
+IAM_016,rapidocr,prep_binary,"Cik-lan
+cf e
+Com
+人",5329.26
+IAM_016,rapidocr,prep_gray,"hit-ean
+Compahmant
+α",3778.134
+IAM_016,rapidocr,raw,"Cih-lan
+conpartuont
+人",4293.373
+IAM_016,tesseract,prep_binary,a bAt-cher com     of Do,2046.732
+IAM_016,tesseract,prep_gray,a At-ches Compattmart of Ihe,5827.024
+IAM_016,tesseract,raw,a bn-chesr Conmpartuart of Do,1179.754
+IAM_016,trocr_handwritten,prep_binary,a first-class com ... . . . . . . . .,8268.178
+IAM_016,trocr_handwritten,prep_gray,a first-class compartment of the,3263.719
+IAM_016,trocr_handwritten,raw,a first-class compartment of the,3927.291
+IAM_017,rapidocr,prep_binary,"erey
+Xast
+progress,
+Jecau&
+mmer",4704.242
+IAM_017,rapidocr,prep_gray,"Heree)
+taste
+progress,
+Decause
+wesemmer",4259.003
+IAM_017,rapidocr,raw,"derer)
+taste
+progress,
+Because",4533.434
+IAM_017,tesseract,prep_binary,"PFORTESS , QecanSse ABerr were pre of task",5458.125
+IAM_017,tesseract,prep_gray,"prapress, Recause AGey were amen of Aas",1518.485
+IAM_017,tesseract,raw,"OraQyESs , Recanse AAey were amen of Aask€",4831.542
+IAM_017,trocr_handwritten,prep_binary,"progress , because then were men of task",5557.654
+IAM_017,trocr_handwritten,prep_gray,"Dradress , McCaust Amen were men of Alaska",4401.029
+IAM_017,trocr_handwritten,raw,"progress , because they were men of taste",2937.32
+IAM_018,rapidocr,prep_binary,"9s0
+eeerae
+eujoymeut
+more",4442.895
+IAM_018,rapidocr,prep_gray,"exquisike
+eeertal
+eujoymeut
+omo
+more",5376.352
+IAM_018,rapidocr,raw,"more
+eujoymeut
+930
+eeertae",4558.514
+IAM_018,tesseract,prep_binary,MOTe exquisite Oncd elbereok Qu JOM eer xO,2109.501
+IAM_018,tesseract,prep_gray,MOre CKQUAS INE onc elberenk Qu JOU eer xo,8123.286
+IAM_018,tesseract,raw,MOTE EKQUISANE Our elhereak 2nr\joumert Ao,2090.572
+IAM_018,trocr_handwritten,prep_binary,more exquisite and ethereal enjoyment to,2809.061
+IAM_018,trocr_handwritten,prep_gray,more exquisite and ethereal environmental and,3834.327
+IAM_018,trocr_handwritten,raw,more exquisite and ethereal enjoyment to,4380.007
+IAM_019,rapidocr,prep_binary,"eBnety1
+Bossius
+3g
+Qess
+Q.
+OFS",6002.774
+IAM_019,rapidocr,prep_gray,"eBnety1
+Bassius
+Q、OS
+Qass",4320.095
+IAM_019,rapidocr,raw,"eBnetyi
+Bassius
+Qess cQeosly
+QOS",4809.364
+IAM_019,tesseract,prep_binary,"eBnery , of, aS KssiuS Es Reas",5454.924
+IAM_019,tesseract,prep_gray,"Caner , Of, aS KassiuS Es eas da.",5005.279
+IAM_019,tesseract,raw,"eBnerty , OY, aS fmssiusS Es Kes d",7368.515
+IAM_019,trocr_handwritten,prep_binary,"element , or , as Kassius less clearly",8138.631
+IAM_019,trocr_handwritten,prep_gray,"elements , or , as itssessing less cheaply",5282.994
+IAM_019,trocr_handwritten,raw,"elderly , or , as Bassius less clearly",5974.796
+IAM_020,rapidocr,prep_binary,"HlatAeey
+OfAee
+Baed
+Testore",6998.477
+IAM_020,rapidocr,prep_gray,"HeatAerey
+Aee
+Baed
+restose",6667.962
+IAM_020,rapidocr,raw,"magrtogr
+elais
+Alie
+Baed
+restose",7052.077
+IAM_020,tesseract,prep_binary,ot Akers restexe. Ke Cair o€ Mae BaAkd,4495.608
+IAM_020,tesseract,prep_gray,"CA
+‘     Mae 2
+of€
+Mae Qair
+2
+Kot Arex, Tes-ox«",9535.735
+IAM_020,tesseract,raw,"Kot Abner, restexe Kae Gar of Mae BAA",2052.376
+IAM_020,trocr_handwritten,prep_binary,that then restore the hair of the bald,6281.412
+IAM_020,trocr_handwritten,prep_gray,that Allen restorre the chair of the world,7780.54
+IAM_020,trocr_handwritten,raw,that they restore the hair of the bald,8968.458
+IAM_021,rapidocr,prep_binary,"Smp.gr
+{lioud pol- fax
+加
+He
+Corucl ole
+by",5464.032
+IAM_021,rapidocr,prep_gray,"Cormcle ol by  he
+Smp.ys
+B
+He slioud pol- fax
+g01",5257.054
+IAM_021,rapidocr,raw,"Cormc ke ol  by  he
+Smp.gs
+加
+g01
+Hae
+seioud poll- fax",6031.779
+IAM_021,tesseract,prep_binary,"Copsecle ol oy Le thidiire tale of He Stior.g potl- tax,",1742.262
+IAM_021,tesseract,prep_gray,"Copucle ol by Lhe Lhidiise lale of He Stiou.g potl- tar,",5435.901
+IAM_021,tesseract,raw,"Copucle ol by fe thidire tale of He Stiov.g potl- fax,",3454.332
+IAM_021,trocr_handwritten,prep_binary,Corrected by the Slidwe Sale of the island poll-tax .,6549.879
+IAM_021,trocr_handwritten,prep_gray,Corrected by the Tribune Table of the Maud wall-tax .,5323.868
+IAM_021,trocr_handwritten,raw,"Corrected by the sliding scale of the Second poll-tax ,",5657.102
+IAM_022,rapidocr,prep_binary,"adar
+accepi
+elper
+ho
+unor",4907.606
+IAM_022,rapidocr,prep_gray,"accep
+ulpe
+hod
+padare
+o
+role
+unor",5859.292
+IAM_022,rapidocr,raw,"pada
+accep
+UM
+Welpe",5272.21
+IAM_022,tesseract,prep_binary,wal prepared {o accepl \le- role of [anor lulbe-,7192.241
+IAM_022,tesseract,prep_gray,et prepeued {o accep \lw- role of (anor lupe,2790.055
+IAM_022,tesseract,raw,vol prepared {o accep \lw- role o| anior Wiper,4478.205
+IAM_022,trocr_handwritten,prep_binary,not prepared to accept the role of junior killer,5857.969
+IAM_022,trocr_handwritten,prep_gray,"not prepared to accept the role or , under fuller",4721.804
+IAM_022,trocr_handwritten,raw,not prepared to accept the role of junior helper,6816.635
+IAM_023,rapidocr,prep_binary,"eldest
+living
+Limosliced with
+Qrother
+then
+My
+wαj
+in",6140.729
+IAM_023,rapidocr,prep_gray,"Limoskiced
+Brother
+then
+11!m
+My
+fiving
+waj
+in",5085.654
+IAM_023,rapidocr,raw,"eldest
+Limoskied
+Bvother
+then
+11!m
+My
+Living
+waj
+in",4513.813
+IAM_023,tesseract,prep_binary,"My eldest ro ther wa) then Aiving in Limpskietd witl,",2570.11
+IAM_023,tesseract,prep_gray,"My eldest Rrothery war then Living in Limpstietd with,",14036.863
+IAM_023,tesseract,raw,My eldest Rrothey war then Living in Limp Fietd with,6363.625
+IAM_023,trocr_handwritten,prep_binary,I'll start brother was then living in Limosfield with,7817.914
+IAM_023,trocr_handwritten,prep_gray,I'll effect whether was then living in Limasfield with,5027.935
+IAM_023,trocr_handwritten,raw,My eldest brother was then living in Limpsfield with,5224.727
+IAM_024,rapidocr,prep_binary,"fortunalely
+wαs able to
+1Y",5002.873
+IAM_024,rapidocr,prep_gray,+Son,3282.833
+IAM_024,rapidocr,raw,"+soh
+hatounto",4385.741
+IAM_024,tesseract,prep_binary,Most fortunately | was oble to Engage sho Rey. €.0. Euitd in,3720.214
+IAM_024,tesseract,prep_gray,Mosh forlumadely | was able to ENGoge ho Rey. €.V0. Euitd om,5435.038
+IAM_024,tesseract,raw,Mot forlunelely \ was able to Engage wo Rey. €.0. Evitd in,7379.216
+IAM_024,trocr_handwritten,prep_binary,most fortunately I was able to engage the Rev. C. U. Ev.Tt. in,7344.845
+IAM_024,trocr_handwritten,prep_gray,MOSTfortunately I was able to engage the K4v.C.U.C.C.C.U.M.M.M.M,16577.885
+IAM_024,trocr_handwritten,raw,Most fortunately I was able to engage the Rev. E. D. Evitt in,10297.772
+IAM_025,rapidocr,prep_binary,"moried. K
+o L
+reporoled
+yochicobll
+oiH
+bllu
+01",6252.891
+IAM_025,rapidocr,prep_gray,"mared. H wo
+wo
+reporoled
+prachicobel
+oiHe
+beeu",4964.33
+IAM_025,rapidocr,raw,"Drachicobel
+maried. H wo>
+beeu
+reporoled",5012.046
+IAM_025,tesseract,prep_binary,Boke mened. J bbe not r6poroled of practricetle 7 Hn,1635.946
+IAM_025,tesseract,prep_gray,pltu mene’. J We> uot Kporoled at practical 107 Ha,2231.074
+IAM_025,tesseract,raw,bebu mened. J tbe wot Koroled af practicable (07 Taw,5498.119
+IAM_025,trocr_handwritten,prep_binary,New married . It was not regarded as Macticskill or Mun,3625.77
+IAM_025,trocr_handwritten,prep_gray,that married . It was not reconciled as NAACP could on them,2208.04
+IAM_025,trocr_handwritten,raw,been married . It was not regarded as practicable within,8516.802
+IAM_026,rapidocr,prep_binary,"wwel
+freedouw
+Fety
+Se
+d3",4517.06
+IAM_026,rapidocr,prep_gray,"uwol
+freecdlouu
+hyaas
+Cau
+a3",3611.073
+IAM_026,rapidocr,raw,"freedou
+s
+talunH
+3
+a3",5727.808
+IAM_026,tesseract,prep_binary,"Larrea  Free cou. wd COW Lalo IAHR safely,",5369.697
+IAM_026,tesseract,prep_gray,"Lwsele freedow. ie Cow fa lo Ine se. feb,",5386.915
+IAM_026,tesseract,raw,"Uwe Freecows wo eo fale Wn He sefehy,",3380.978
+IAM_026,trocr_handwritten,prep_binary,www freedom are can take with safety .,2620.441
+IAM_026,trocr_handwritten,prep_gray,which freedom was can take until safety .,2450.309
+IAM_026,trocr_handwritten,raw,much freedom we can take with safety .,2265.269
+IAM_027,rapidocr,prep_binary,"The
+necovery of
+Calonce
+hi.
+Mue
+tor
+the
+as",3524.886
+IAM_027,rapidocr,prep_gray,"The
+necovery of
+Cadonce
+hi
+due
+Che",5406.153
+IAM_027,rapidocr,raw,"The
+necoveryof
+Calonce
+hi
+Mue
+Che",7085.691
+IAM_027,tesseract,prep_binary,Uhe recovery of her Calonce wwws due to the,3174.579
+IAM_027,tesseract,prep_gray,Uke recovery of fur Calance tvws due Co the,2565.231
+IAM_027,tesseract,raw,Ure recovery of fer Calonce war due (o> th,3029.338
+IAM_027,trocr_handwritten,prep_binary,"the RECOVERN OF INS VALODENCE Urars , due to the",7100.464
+IAM_027,trocr_handwritten,prep_gray,ONE RECOMCEDULS OF INSTRANNOCE ( UROUS DULE INC CHE,6630.427
+IAM_027,trocr_handwritten,raw,The accuracy of his Pallomore was due to the,3163.761
+IAM_028,rapidocr,prep_binary,"kept on inoloors, a fiffy",3108.99
+IAM_028,rapidocr,prep_gray,"lrore,and",3097.952
+IAM_028,rapidocr,raw,"rone,and",3067.72
+IAM_028,tesseract,prep_binary,"Ore, anc” kip tor (e/a rs, ee Kitty gallon hat» Kerry Ces",7669.656
+IAM_028,tesseract,prep_gray,"Ore, ar” hep ton (e/a rs, a Kokky gallon hat - her SL Gas",4564.893
+IAM_028,tesseract,raw,"Ore, AIH kek on (e222 7S, a Fikky gallon het - Ket Glas",6592.416
+IAM_028,trocr_handwritten,prep_binary,"more , and Rlar'on indoors , a fifty gallon ran "" Kerry was",10777.613
+IAM_028,trocr_handwritten,prep_gray,"where , and Illar an indicators , a fifty gallon net "" Merry War",8658.772
+IAM_028,trocr_handwritten,raw,"more , and kept an indoors , a fifty gallon hat . Harry was",7282.404
+IAM_029,rapidocr,prep_binary,"amd Hisr
+and eatly
+repercssioz,tlk
+3s3",4669.691
+IAM_029,rapidocr,prep_gray,andHer,3948.118
+IAM_029,rapidocr,raw,"andHeir
+epecuseione,told",3099.905
+IAM_029,tesseract,prep_binary,aud Yu's Lunas aud cattle repercusmons fo Lick,8744.092
+IAM_029,tesseract,prep_gray,| oy Lunas ond earthly repircucmons to LiL,5469.34
+IAM_029,tesseract,raw,and Hoos Lunar 8 earthly repercuscions fo we,9469.157
+IAM_029,trocr_handwritten,prep_binary,"and their lunar and earthly repercussions , to much",4888.194
+IAM_029,trocr_handwritten,prep_gray,"about Harley Millar check Pearlbury productions , to make",4396.933
+IAM_029,trocr_handwritten,raw,"and their lunar and earthly repercussions , to much",4136.302
+IAM_030,rapidocr,prep_binary,"Mole
+Conciously",5109.526
+IAM_030,rapidocr,prep_gray,"Mole
+Conscioushy
+syanbelised, ony",4888.755
+IAM_030,rapidocr,raw,"Mole
+Consciously",6141.926
+IAM_030,tesseract,prep_binary,"Nike   Conserotoley   Ob eroonscrinbly,   Lymbeh'ses, oy",11532.888
+IAM_030,tesseract,prep_gray,"Mole Comerotsly Ome rtrcons Cc, nly gta 2",3249.949
+IAM_030,tesseract,raw,"Moke Conterotol, Om ertrcons crinkly CYenbeli se of, oy",2120.42
+IAM_030,trocr_handwritten,prep_binary,"more Conscribe , or unconscious , tymtrised , our-",4968.861
+IAM_030,trocr_handwritten,prep_gray,"MR. Concordals , O-uncoscopicismible , Symbolism , and",5054.531
+IAM_030,trocr_handwritten,raw,"Mike consciously or unconsciously synthesized , any-",1978.148
+IAM_031,rapidocr,prep_binary,"Sble
+aw-therity",3479.615
+IAM_031,rapidocr,prep_gray,"nble
+auHherity",6144.601
+IAM_031,rapidocr,raw,"nble
+autheity",4404.848
+IAM_031,tesseract,prep_binary,ywible sArvce of asthon ty .,792.187
+IAM_031,tesseract,prep_gray,,289.304
+IAM_031,tesseract,raw,yible sauce of asthe ty |,4131.284
+IAM_031,trocr_handwritten,prep_binary,article source of authority .,3586.604
+IAM_031,trocr_handwritten,prep_gray,subtle source of arithmetic .,3014.372
+IAM_031,trocr_handwritten,raw,sible source of authority .,3192.001
+IAM_032,rapidocr,prep_binary,"Isilf int。
+f'g ~0
+did",4230.644
+IAM_032,rapidocr,prep_gray,"si1f
+bid
+into",4888.14
+IAM_032,rapidocr,raw,"Fsi1f
+ovbit
+did
+iht0",5504.514
+IAM_032,tesseract,prep_binary,"fol f indo owhid id d Jo/,",2970.106
+IAM_032,tesseract,prep_gray,ts Af ray & ov bd id od /o/,2305.743
+IAM_032,tesseract,raw,fs /f rane © ow bid i¢é of /o/,4204.528
+IAM_032,trocr_handwritten,prep_binary,itself into orbit it did,2886.584
+IAM_032,trocr_handwritten,prep_gray,itself into or but it did,4094.441
+IAM_032,trocr_handwritten,raw,itself into orbit it did,2810.044
+IAM_033,rapidocr,prep_binary,"Tes
+ths
+mof+ofs
+Mives.
+S3
+snq
+mv ch",4407.406
+IAM_033,rapidocr,prep_gray,"1es
+ths
+Sctoutfvom
+Mives.
+yoncs
+bus",5153.508
+IAM_033,rapidocr,raw,"1es
+th
+ssctoctfvom
+Divus.
+yucs",6177.135
+IAM_033,tesseract,prep_binary,"es, tL, bus sof out fview Dives. SD are ch",4451.414
+IAM_033,tesseract,prep_gray,"Tes, BAe bus set vt from Wires, $9 ack",695.322
+IAM_033,tesseract,raw,"Tes  t, bs sf out fv em lees SD ee:",2634.867
+IAM_033,trocr_handwritten,prep_binary,105 . The bus set out from 1UVvas . 30 which,4957.717
+IAM_033,trocr_handwritten,prep_gray,IRS . The bus set out from Illinois . 20 March,4882.362
+IAM_033,trocr_handwritten,raw,"Yes , the bus set out from Divas . So much",4097.193
+IAM_034,rapidocr,prep_binary,"Gud
+boys
+wifh
+hicc,",3300.326
+IAM_034,rapidocr,prep_gray,"mounnf
+boys
+nith
+br",4105.001
+IAM_034,rapidocr,raw,"mouny
+boys
+nith
+br",4400.828
+IAM_034,tesseract,prep_binary,"bp boys  egeally Lice, Gun of with fv mort",7524.559
+IAM_034,tesseract,prep_gray,"be boys egeally Lice, Gna with fuv mone",12777.589
+IAM_034,tesseract,raw,"bp boys egeally lifco, Guo wit hh fuv wmouwt",3739.903
+IAM_034,trocr_handwritten,prep_binary,"or boys equally nice , and with two more",4174.023
+IAM_034,trocr_handwritten,prep_gray,"on books equally nice , much with your novel",3259.236
+IAM_034,trocr_handwritten,raw,"be boys equally nice , and with far more",5634.132
+IAM_035,rapidocr,prep_binary,"Jusses
+Broglbors
+BuP
+Pale,
+‘Y3
+L"".",4314.543
+IAM_035,rapidocr,prep_gray,"Susses
+Vzg ral
+Brougltous
+Bu
+5~",4877.904
+IAM_035,rapidocr,raw,"Vagpale
+Brouglfors
+sossn
+Wes.",5042.493
+IAM_035,tesseract,prep_binary,"esses      :
+ays  Clau& .  Vrs poke, Brovahtons boss, Be. /",3602.68
+IAM_035,tesseract,prep_gray,"Wesses Crawh. Vay pale, frovyltos ws. B+",2173.898
+IAM_035,tesseract,raw,"is as      Ls           H
+S$  [ene a  Las poke, Brovg toss Lah - 4. }",10733.799
+IAM_035,trocr_handwritten,prep_binary,"lesser clownd . Very pale , Broughtons was . but",2112.188
+IAM_035,trocr_handwritten,prep_gray,"JAMES CLEAD . Why would , Philadelphia was . One",4931.972
+IAM_035,trocr_handwritten,raw,"Suisses crowd . "" Very pale , Broughtons was . But",5259.781
+IAM_036,rapidocr,prep_binary,"Sudldonly
+fawrd .
+Broughos, id I fhovghf
+h
+Croudcl",4828.8
+IAM_036,rapidocr,prep_gray,"Suddanly
+frwad .
+h
+croudeol",4751.043
+IAM_036,rapidocr,raw,"Sudldonly
+p6of:spos
+eroudcol
+frwacl
+3",3977.006
+IAM_036,tesseract,prep_binary,"Sex obol a by be crochet dover .  Grougbons, 7 J dL ovg Af",1530.143
+IAM_036,tesseract,prep_gray,"6          S,   7  Jt
+Su                                                           .",4409.881
+IAM_036,tesseract,raw,,1439.66
+IAM_036,trocr_handwritten,prep_binary,suddenly re crouched toward . Broughtons . ( I thought,4046.04
+IAM_036,trocr_handwritten,prep_gray,"children due to increased the National . Buckinghams , I Amumpall",5079.165
+IAM_036,trocr_handwritten,raw,"Suddenly he crouched forward . "" Broughtons , if I thought",6553.166
+IAM_037,rapidocr,prep_binary,"人oy
+pjno
+hove
+misur
+rovol
+dnol
+dn",5928.162
+IAM_037,rapidocr,prep_gray,"人y
+pno
+the
+measurec
+andl
+have
+dn",4690.135
+IAM_037,rapidocr,raw,"coul
+mecsure
+roadl
+and
+have
+dn",3749.803
+IAM_037,tesseract,prep_binary,they coulel nave meosurect up the roact anet,6998.447
+IAM_037,tesseract,prep_gray,they coulol have measurect up the rowel and,3034.604
+IAM_037,tesseract,raw,Phey could have measurect up the react anet,5661.442
+IAM_037,trocr_handwritten,prep_binary,( New could have measured up the road and,5819.798
+IAM_037,trocr_handwritten,prep_gray,( MEV COVID 19AVE MRSUSUREAL U.D. THE ROAD AND,7249.814
+IAM_037,trocr_handwritten,raw,they could have measured up the road and,3136.855
+IAM_038,rapidocr,prep_binary,"fhat
+αf a
+i'sland.
+Now
+Casto wu y
+j4os D
+qn a",3324.846
+IAM_038,rapidocr,prep_gray,"i'sland.
+Now
+ofa
+15
+Castawuy
+DuD",5262.125
+IAM_038,rapidocr,raw,"thatofa
+i'sland.
+Now
+Casta wuy
+dna",4421.588
+IAM_038,tesseract,prep_binary,frat of a Castaway on a desert slant. Wow,2522.559
+IAM_038,tesseract,prep_gray,fhat of a Castaway on a peseré (slant. Wow,7482.162
+IAM_038,tesseract,raw,that of a Castaway on a eseré (slant. Wow,6132.089
+IAM_038,trocr_handwritten,prep_binary,ends of a Castaway on a 0ksert Island . Now,4353.687
+IAM_038,trocr_handwritten,prep_gray,""" Most of a castaway on a Olisert Island . Now",2423.538
+IAM_038,trocr_handwritten,raw,that of a castaway on a desert island . Now,3208.039
+IAM_039,rapidocr,prep_binary,"Though
+Wngs
+acl
+Vou
+MM
+ar",4429.395
+IAM_039,rapidocr,prep_gray,"y6n0y
+n0人
+wngs
+your
+ancl
+art",3821.075
+IAM_039,rapidocr,raw,"hough
+mngs
+your
+your
+acl
+arte",4579.277
+IAM_039,tesseract,prep_binary,"(hough your rain gs aud wear SCAS are rE,",14674.965
+IAM_039,tesseract,prep_gray,"/ hea gh     ry wet
+<G  your nimngs aul year SCAMS are new,",7782.014
+IAM_039,tesseract,raw,"(hough Vy eur ei gs aud year SCAT Gre rE,",2904.798
+IAM_039,trocr_handwritten,prep_binary,I wouldn your what and your scars are new .,3598.218
+IAM_039,trocr_handwritten,prep_gray,I wouldn your minds and your scars are new .,3955.78
+IAM_039,trocr_handwritten,raw,"Though your wings and your scars are new ,",3481.194
+IAM_040,rapidocr,prep_binary,"wollip.
+Nying
+tsmm00
+but
+sosid
+SLe",6056.322
+IAM_040,rapidocr,prep_gray,"Couwertbut
+Beyl
+phos
+Nyilng",4669.614
+IAM_040,rapidocr,raw,"Couwertbut
+Bey
+m10n
+hyilng
+said
+SLe",4189.612
+IAM_040,tesseract,prep_binary,"COWUMeret , loud “Besy| Sai volte, KUe Was Nytiag",3117.262
+IAM_040,tesseract,prep_gray,"COUumeret , loud “Sesy| Said rotlecey.. Sle wes ty ting",13177.279
+IAM_040,tesseract,raw,COUUeret | lout “Sesy| Said voter: Sle Was Ny tiag,11515.852
+IAM_040,trocr_handwritten,prep_binary,comment . and beryl and nothing . She was trying,3596.926
+IAM_040,trocr_handwritten,prep_gray,"achievement , and being still nothing , She was trying",5014.992
+IAM_040,trocr_handwritten,raw,"Commemort , last Beryl said nothing . She was trying",3886.733
+IAM_041,rapidocr,prep_binary,"fy
+drag
+Hhe fruHh
+must",4621.333
+IAM_041,rapidocr,prep_gray,"imos
+yu
+HhefnHh",4075.81
+IAM_041,rapidocr,raw,"51mo5
+fyou
+HhefuHh",3727.049
+IAM_041,tesseract,prep_binary,"Sovoly, “ JL Yor must Aran the trnrth",4429.449
+IAM_041,tesseract,prep_gray,"Sov ly, SL yor must Avan the trith",10779.149
+IAM_041,tesseract,raw,"Sovoly, ‘ JE yor must Arac the frnith",8495.422
+IAM_041,trocr_handwritten,prep_binary,shown . It you must draw the truth,4965.776
+IAM_041,trocr_handwritten,prep_gray,"wouldn , of your most older the truth",2063.315
+IAM_041,trocr_handwritten,raw,"slowly , "" If you must drag the truth",2628.486
+IAM_042,rapidocr,prep_binary,"11
+Aoww
+Pob",3515.563
+IAM_042,rapidocr,prep_gray,30>,3078.459
+IAM_042,rapidocr,raw,pob,6354.566
+IAM_042,tesseract,prep_binary,Moun acods wn oem,4074.974
+IAM_042,tesseract,prep_gray,"| re
+Moun 920",3146.189
+IAM_042,tesseract,raw,A own  aod. ln OAn |,2795.031
+IAM_042,trocr_handwritten,prep_binary,Brown good man,1880.912
+IAM_042,trocr_handwritten,prep_gray,drown good man,2168.696
+IAM_042,trocr_handwritten,raw,drown good man .,2064.032
+IAM_043,rapidocr,prep_binary,"Subsect Jor
+""H's a command,"" he said.
+discussion.",4678.009
+IAM_043,rapidocr,prep_gray,"Suhsect
+discussion. ""H's a command,"" he said
+Fdor",4258.212
+IAM_043,rapidocr,raw,"Subsect
+dor
+discussion. ""H's a command,"" he said",3710.025
+IAM_043,tesseract,prep_binary,"Sulogect lor discussion. ""H's a command,"" he sad.",2379.659
+IAM_043,tesseract,prep_gray,"Sulocect lor discussion. ""H's a command, “ he said.",1470.382
+IAM_043,tesseract,raw,"Sulogect lor discussion. ""H's a command,"" he sad.",3382.358
+IAM_043,trocr_handwritten,prep_binary,"subrecr for discussion . "" It's a command , "" he said .",4171.258
+IAM_043,trocr_handwritten,prep_gray,"subject for discussion . It's a command , "" he said .",5860.925
+IAM_043,trocr_handwritten,raw,"subject for discussion . "" It's a command , "" he said .",6492.471
+IAM_044,rapidocr,prep_binary,"Vea cod Jor hevr addvess h
+her eyes
+and",3867.521
+IAM_044,rapidocr,prep_gray,"Vea Cod Jor her addves beo,""80
+and
+hereyes",4787.583
+IAM_044,rapidocr,raw,"veaGod Jor hev addvess heo,
+sand
+hereyes",5182.942
+IAM_044,tesseract,prep_binary,"her ewes  and veachod {or he addvees loach , “4'L0",2272.984
+IAM_044,tesseract,prep_gray,"her WES aud Ven Sod {ov hev addvess leech, 4'K0",3562.328
+IAM_044,tesseract,raw,"hey SWES  and veachod {or hey addvess loeb, “4 'L0",7680.256
+IAM_044,trocr_handwritten,prep_binary,"her eyes and reached for her address loop , I'll",5827.083
+IAM_044,trocr_handwritten,prep_gray,"her emies and reached 1 or her address took , 1 "" U",4801.46
+IAM_044,trocr_handwritten,raw,"her eyes and reached for her address book . "" I'll",3843.346
+IAM_045,rapidocr,prep_binary,"the modern equivalanh @ Ho&-coad and suord
+n",4201.837
+IAM_045,rapidocr,prep_gray,in themodern equiralanh @ HoQ-coad and Suord.,3880.964
+IAM_045,rapidocr,raw,In themodern equiralenh@Ho-coad and Suord,3649.951
+IAM_045,tesseract,prep_binary,"in ths modern ediuvalant a HoW-coat and Suse,",2781.949
+IAM_045,tesseract,prep_gray,in tho madern eduvalant a\ Hol-coat and Sod.,10929.697
+IAM_045,tesseract,raw,"in the modern eduivalant a Hol-coat and Sisco,",10293.165
+IAM_045,trocr_handwritten,prep_binary,in the modern equivalent of the 2-coat and guard .,4927.504
+IAM_045,trocr_handwritten,prep_gray,in the modern equivalent 21 ft102-coat and sword .,4567.532
+IAM_045,trocr_handwritten,raw,in the modern equivalent of frock-coat and sword .,5526.804
+IAM_046,rapidocr,prep_binary,"on eamestly.hrmt nof
+Looh !""
+he went
+goung",5099.744
+IAM_046,rapidocr,prep_gray,"on eamestly“horrt net
+he went
+going",4441.46
+IAM_046,rapidocr,raw,"on eamestey.o'renot
+hewent
+going",4331.943
+IAM_046,tesseract,prep_binary,‘Look! fe went om eamantly You art wet going,3135.365
+IAM_046,tesseract,prep_gray,"‘Lock! fe wont om earnantly ""You we net gerng",1849.906
+IAM_046,tesseract,raw,"‘Lock fe wend om earnantly ""You wt net gorng",2501.247
+IAM_046,trocr_handwritten,prep_binary,took . He went on earnestly for me well going,3316.682
+IAM_046,trocr_handwritten,prep_gray,"terer , the wind on earnestly from are not growing",3598.687
+IAM_046,trocr_handwritten,raw,""" Look ! "" he went on earnestly . "" "" "" "" are not going",7037.038
+IAM_047,rapidocr,prep_binary,"Dowα
+八
+ble
+shif. e",4895.236
+IAM_047,rapidocr,prep_gray,"Dowol,shll
+his
+blue
+sh.he",4706.308
+IAM_047,rapidocr,raw,"Dowol,sfill
+nearing
+hs
+blue
+shi.e",3880.798
+IAM_047,tesseract,prep_binary,Dowot y sf ACATITG Aas ble  cMece Ss habl. Me,6081.631
+IAM_047,tesseract,prep_gray,YYowot - sft  A CAIAG  A7s ble   cAeck Shirk. Ke,9026.547
+IAM_047,tesseract,raw,"DYowot , SAM ACR MAG Atqs Ble check Shirk. He",4927.793
+IAM_047,trocr_handwritten,prep_binary,"Dowd , still wearing his blue clock shirt . He",5743.261
+IAM_047,trocr_handwritten,prep_gray,"moved , still wearing his blue click shirt . He",2814.634
+IAM_047,trocr_handwritten,raw,"Dowd , still wearing his blue check shirt . He",3551.146
+IAM_048,rapidocr,prep_binary,"biy
+oreraMs. Very
+h
+hom br
+5oos",5983.662
+IAM_048,rapidocr,prep_gray,"h'Hle
+614
+Very
+h
+h
+hombre
+overals."".
+yoos",5958.121
+IAM_048,rapidocr,raw,"h
+hombr
+614
+hl
+in
+Soon",5463.464
+IAM_048,tesseract,prep_binary,Afi  hhve    L901 OVC 4   oy   o-ecrats.  Ferny  soou “He,21141.365
+IAM_048,tesseract,prep_gray,"HfLC hhe  Aeotw DAE 44 oy overels. ber, SOO4f “ee",13226.016
+IAM_048,tesseract,raw,"YL hi be  420t OE 74 oY orerets. ber, Seon “4e",7717.899
+IAM_048,trocr_handwritten,prep_binary,the little hombre in oily overalls . Very soon the,3995.625
+IAM_048,trocr_handwritten,prep_gray,and little humble in big overalls . Very soon the,5243.298
+IAM_048,trocr_handwritten,raw,the little hombre in big overalls . Very soon he,6449.709
+IAM_049,rapidocr,prep_binary,"handing
+Hhem
+bu
+加
+90x
+\
+xII
+we",5989.678
+IAM_049,rapidocr,prep_gray,"bupuoy
+Hhen
+bu
+y0b
+110
+he",6326.771
+IAM_049,rapidocr,raw,"bnpuny
+unyt
+buk
+90x
+we",5751.045
+IAM_049,tesseract,prep_binary,handing  Ahese7  fo  assy ~ bak  JAS  wl we  GOK,2052.905
+IAM_049,tesseract,prep_gray,"Aav dive g  thew? §6fo  as, "" bork  YAS al ne  GOK*",7888.464
+IAM_049,tesseract,raw,Aaerdl cg  the¢e7  f~O  aS >} - Bark  JAS  al we  GOK,10981.891
+IAM_049,trocr_handwritten,prep_binary,"handing them to us , but its all we got",3973.096
+IAM_049,trocr_handwritten,prep_gray,"handing them to us , but its all we are",6013.65
+IAM_049,trocr_handwritten,raw,"handing them to us , "" but it's all we got",5609.825
+IAM_050,rapidocr,prep_binary,"siivple
+who
+Knen
+ToL
+QbouL
+e",5238.56
+IAM_050,rapidocr,prep_gray,"simnpke
+who
+a
+0
+7n0g0
+men
+maybe",5542.083
+IAM_050,rapidocr,raw,"simnple
+who
+0
+maybe
+men",4974.676
+IAM_050,tesseract,prep_binary,Sirvyp te 110 «40 tHen a fof piaybe abouk,6009.087
+IAM_050,tesseract,prep_gray,Sip te Wen «4o Anen a fof pIaybe€ aber,2994.272
+IAM_050,tesseract,raw,Sip te 21227 who tknenr a fo raybe aSeur,5114.487
+IAM_050,trocr_handwritten,prep_binary,simple men who knew a lot maybe about,2435.673
+IAM_050,trocr_handwritten,prep_gray,immobile mean would knew a lot maybe about,2632.512
+IAM_050,trocr_handwritten,raw,simple men who knew a lot maybe about,2751.396
+IAM_051,rapidocr,prep_binary,"he re
+Koper
+90x
+fiie
+Calecr
+Mils
+Qmoni",4474.319
+IAM_051,rapidocr,prep_gray,"here
+Roper
+106
+S Hh
+HPles
+amon",4919.738
+IAM_051,rapidocr,raw,"hevre
+Roper
+SnHh
+106",5069.745
+IAM_051,tesseract,prep_binary,catletl” Kooe- S720 KO ‘he re gor frre Af ?ES av20g,7749.795
+IAM_051,tesseract,prep_gray,catlett” Koge-~ SA LA. “he ve ger frre ALAS ACOAg,6494.954
+IAM_051,tesseract,raw,"alle? Koge~ Sruvth, here got fire niflles aniong",4402.95
+IAM_051,trocr_handwritten,prep_binary,called Kober Smith . We're not two rifles among,3860.219
+IAM_051,trocr_handwritten,prep_gray,"called Koder Smith , were not five rifles among",2478.894
+IAM_051,trocr_handwritten,raw,"called Roper Smith . "" We've got five rifles among",4306.365
+IAM_052,rapidocr,prep_binary,"hall o M
+hidMot
+fuw
+day
+α
+ago",4789.999
+IAM_052,rapidocr,prep_gray,"few
+day
+a
+ago",4682.95
+IAM_052,rapidocr,raw,"hidMota
+fall
+lary
+050",4451.087
+IAM_052,tesseract,prep_binary,fale fon Me ferrh fone a bes dlayp age.,3516.554
+IAM_052,tesseract,prep_gray,fale for Ae fark Ame a bes dag age.,4336.892
+IAM_052,tesseract,raw,fale for te fred feme a hes dag age.,3672.456
+IAM_052,trocr_handwritten,prep_binary,table for the first time a few days ago .,4342.159
+IAM_052,trocr_handwritten,prep_gray,table for the first final a new clears ago .,3283.959
+IAM_052,trocr_handwritten,raw,table for the first time a few days ago .,3734.584
+IAM_053,rapidocr,prep_binary,"30??y
+wyself.""
+Gay
+laughed,Doc
+('d
+noh
+do3",4901.546
+IAM_053,rapidocr,prep_gray,"u uyself.""
+Gay
+laughed, Doc
+d
+mamy
+noh
+903",5160.4
+IAM_053,rapidocr,raw,"Gay
+(aughed,Doc
+d",4304.515
+IAM_053,tesseract,prep_binary,"wl marry You uaysely | Gay laughec!, Doc wad",4053.609
+IAM_053,tesseract,prep_gray,"id marcy you uaysely Gay laughecl, Doc Was",2344.074
+IAM_053,tesseract,raw,"’  a (   heal, Doc WAS
+id saney You waysely  G ry Laug",9503.515
+IAM_053,trocr_handwritten,prep_binary,"I'd marry you myself . Van laughed , Doc was",5348.617
+IAM_053,trocr_handwritten,prep_gray,"I'd marry you himself . Law launched , Doc was",3546.001
+IAM_053,trocr_handwritten,raw,"I'd marry you myself . "" Gay laughed , Doc was",2962.058
+IAM_054,rapidocr,prep_binary,fr,3508.514
+IAM_054,rapidocr,prep_gray,"~lched
+fhr
+anig",4274.212
+IAM_054,rapidocr,raw,"fhr
+lched",4828.41
+IAM_054,tesseract,prep_binary,wn boheo\    tLe Celene    SANSA Ling,2306.695
+IAM_054,tesseract,prep_gray,Pn b-ohea\    Shek oe ete A ban   Se Rae,12590.49
+IAM_054,tesseract,raw,~ tn~ k-clhesl\    fy   ale nem   ape eae,9497.282
+IAM_054,trocr_handwritten,prep_binary,watched the workmen constructions,3646.654
+IAM_054,trocr_handwritten,prep_gray,matched the workers for the future,3169.228
+IAM_054,trocr_handwritten,raw,watched the workmen constructing,3159.088
+IAM_055,rapidocr,prep_binary,".`02
+immeoliatly.
+Hf isn't at
+,C
+Said",3314.826
+IAM_055,rapidocr,prep_gray,"No
+immeoliatly.
+pmOs1C
+isn'tat",4769.102
+IAM_055,rapidocr,raw,"02
+immeoliatly.
+pmOs1C
+t isn't at",3399.384
+IAM_055,tesseract,prep_binary,"‘No, DE Said immecketly. “A isn't at",1127.81
+IAM_055,tesseract,prep_gray,"“No, ""De sath  imme okatly,  “ A isnt at",2414.911
+IAM_055,tesseract,raw,"‘No, DE said immeoetly, “A isnt at",2006.284
+IAM_055,trocr_handwritten,prep_binary,No. I ! Said immediatin . It isn't at,5384.447
+IAM_055,trocr_handwritten,prep_gray,No. It said immediatin . It isn't at,6123.694
+IAM_055,trocr_handwritten,raw,""" No , "" Di said immediately . "" It isn't at",7619.04
+IAM_056,rapidocr,prep_binary,"J suppese
+itwas
+Qur
+Car
+hc
+y",4549.728
+IAM_056,rapidocr,prep_gray,"itwas
+your
+suppose
+Car
+he",4204.151
+IAM_056,rapidocr,raw,"itwas
+your
+Jsuppose
+Car
+he",4238.655
+IAM_056,tesseract,prep_binary,iF WAS Your Caf J Supyese he,6728.154
+IAM_056,tesseract,prep_gray,ib WAS You Caf J Suppose he,1926.505
+IAM_056,tesseract,raw,ijt Was © eee  Cal J Suppose  he,3709.636
+IAM_056,trocr_handwritten,prep_binary,it was your car v suppose he,2989.641
+IAM_056,trocr_handwritten,prep_gray,it was their car v suppose he,3043.927
+IAM_056,trocr_handwritten,raw,it was your car I suppose he,2869.319
+IAM_057,rapidocr,prep_binary,"darling,
+happiy.
+Jshall take
+Said",3516.388
+IAM_057,rapidocr,prep_gray,"darling,
+happily.
+Jshaltake
+Di
+Sad",3290.276
+IAM_057,rapidocr,raw,"darling,
+happily.
+Jshall take
+Sad",3417.236
+IAM_057,tesseract,prep_binary,has ine | man Sartch hapell. ° J Shall Aakeg,8765.047
+IAM_057,tesseract,prep_gray,"+ J Shall Aiea
+«  hagely.
+Di Sach
+has ine |",2648.57
+IAM_057,tesseract,raw,"clas ling —
+ns,  Ii catch haggle.“
+pe.   Py Shall Aaka",6687.081
+IAM_057,trocr_handwritten,prep_binary,darling . It said happily . I Shall take,2358.912
+IAM_057,trocr_handwritten,prep_gray,Carolina . It said happily . I shall take,2598.486
+IAM_057,trocr_handwritten,raw,"darling , "" Di said happily . "" I shall take",3199.757
+IAM_058,rapidocr,prep_binary,"behalc
+Lihe
+ang+hing
+of+he kind . J",2945.248
+IAM_058,rapidocr,prep_gray,"beharelile
+ang+hing
+offhe
+kind.J",3548.006
+IAM_058,rapidocr,raw,"beharelihe
+ans+hing
+oftheeind.",4149.134
+IAM_058,tesseract,prep_binary,cehave like anothing of the Cin . V,178.862
+IAM_058,tesseract,prep_gray,behave ike ano thine ofthe nd. 7,725.152
+IAM_058,tesseract,raw,behave ike ano thine of the Mind . J,3167.328
+IAM_058,trocr_handwritten,prep_binary,behave like anything of the kind . I,2614.336
+IAM_058,trocr_handwritten,prep_gray,debate like anything of the land . V,3366.114
+IAM_058,trocr_handwritten,raw,behave like anything of the kind . I,2132.332
+IAM_059,rapidocr,prep_binary,"grimly,
+hiiofaypaoh
+inlo hi oims.
+Yu'te
+OY",3740.033
+IAM_059,rapidocr,prep_gray,"huub
+inlo his arms.""
+""You'te
+and",3379.272
+IAM_059,rapidocr,raw,"grimly,
+haiafaypabhy
+into hisarms.
+""You'te
+ant",3699.586
+IAM_059,tesseract,prep_binary,"ity, tn! tyggee! fer fitranly ro tet wnat. “dew ve",269.122
+IAM_059,tesseract,prep_gray,"furny , Ot! “ygjed fe! foray to tit til. “Stu 0",533.567
+IAM_059,tesseract,raw,"irny , Ut! “ye fe! fray Wo tt tft. “Tei ve",551.284
+IAM_059,trocr_handwritten,prep_binary,"gramly , and tapered her literally into his arms . ' You're",4999.774
+IAM_059,trocr_handwritten,prep_gray,"Grammy , and imposed her internally into his arms . ' You're",5623.197
+IAM_059,trocr_handwritten,raw,"grimly , and tugged her fiercely into his arms . "" You're",6401.986
+IAM_060,rapidocr,prep_binary,"1co Uiμq
+moadily
+Wr.
+Perhaps
+1's as
+t,
+blycut",3341.898
+IAM_060,rapidocr,prep_gray,"1couing
+woodly
+Wr.
+Perhaps
+S.=
+beycurd
+as",3168.203
+IAM_060,rapidocr,raw,"lcouing
+Woodlily
+Wer.
+Perhaps
+beycund
+it'sas",4551.477
+IAM_060,tesseract,prep_binary,"I, ont mbedlily beyeuut Ver, © terhaps W'S as
+(",206.708
+IAM_060,tesseract,prep_gray,"2 ar Manadlily btycud Ver. lerhap J His ay
+|",272.575
+IAM_060,tesseract,raw,"r, 10) se ee beyed Ver. © férhaps IES as",348.945
+IAM_060,trocr_handwritten,prep_binary,"It , Icolkina moodily beyond her . ' Perhaps it's as",3022.229
+IAM_060,trocr_handwritten,prep_gray,F.looking morality beyond her . Perhaps it's a,3659.718
+IAM_060,trocr_handwritten,raw,"It , looking moodily beyond her . "" Perhaps it's as",4209.617

@@ -1,0 +1,116 @@
+{
+  "available_engines": [
+    "tesseract",
+    "rapidocr",
+    "trocr_handwritten"
+  ],
+  "config": {
+    "annotations": "data/synthetic/annotations.csv",
+    "conditions": [
+      "raw",
+      "preprocessed"
+    ],
+    "images_dir": "data/synthetic/raw_images",
+    "include_cross_encoder": true,
+    "include_supervised": true,
+    "limit": null,
+    "out_dir": "results/synthetic",
+    "rubrics": "data/questions_rubrics.json",
+    "semantic_model": "all-MiniLM-L6-v2",
+    "semantic_models": [
+      "all-MiniLM-L6-v2",
+      "all-MiniLM-L12-v2",
+      "BAAI/bge-small-en-v1.5",
+      "lsa_svd"
+    ],
+    "skip_ocr": false,
+    "split": "test"
+  },
+  "engine_availability": [
+    {
+      "available": true,
+      "engine": "tesseract",
+      "line_level": false,
+      "reason": "available"
+    },
+    {
+      "available": true,
+      "engine": "rapidocr",
+      "line_level": false,
+      "reason": "available"
+    },
+    {
+      "available": false,
+      "engine": "easyocr",
+      "line_level": false,
+      "reason": "dependencies missing"
+    },
+    {
+      "available": false,
+      "engine": "paddleocr",
+      "line_level": false,
+      "reason": "dependencies missing"
+    },
+    {
+      "available": true,
+      "engine": "trocr_handwritten",
+      "line_level": true,
+      "reason": "available (microsoft/trocr-small-handwritten)"
+    }
+  ],
+  "generated_at_utc": "2026-12-06T10:53:16+00:00",
+  "git_commit": "738b190805eed50aa921f45e004e0e7fc045bef6",
+  "overall_status": "ok",
+  "stages": [
+    {
+      "seconds": 328.79,
+      "stage": "1-ocr",
+      "status": "ok"
+    },
+    {
+      "artefact_rows": {
+        "by_category": 20,
+        "per_sample": 160,
+        "significance": 4,
+        "summary": 4,
+        "taxonomy": 4
+      },
+      "seconds": 5.41,
+      "stage": "2-ocr-eval",
+      "status": "ok"
+    },
+    {
+      "seconds": 169.06,
+      "stage": "3-exam-grader",
+      "status": "ok"
+    },
+    {
+      "artefact_rows": {
+        "ablation": 60,
+        "agreement": 3,
+        "by_category": 600,
+        "calibration": 25,
+        "concept_agreement": 6,
+        "concepts": 20,
+        "negation_impact": 120,
+        "propagation": 96,
+        "propagation_by_category": 480,
+        "significance": 96,
+        "summary": 120
+      },
+      "seconds": 7.69,
+      "stage": "4-grader-eval",
+      "status": "ok"
+    }
+  ],
+  "versions": {
+    "cv2": "5.0.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.4",
+    "python": "3.12.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.26.0"
+  }
+}
