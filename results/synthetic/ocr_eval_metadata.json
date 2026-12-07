@@ -1,0 +1,17 @@
+{
+  "track": "2-ocr-eval",
+  "ocr_input": "results/synthetic/ocr_outputs.csv",
+  "annotations": "data/synthetic/annotations.csv",
+  "n_ocr_rows": 160,
+  "n_samples": 40,
+  "engines": [
+    "rapidocr",
+    "tesseract"
+  ],
+  "conditions": [
+    "preprocessed",
+    "raw"
+  ],
+  "bootstrap_resamples": 2000,
+  "seed": 42
+}

@@ -1,0 +1,1 @@
+scorer,norm_mode,family,condition,engine,comparison,n_pairs,n_nonzero,mean_error_gt,mean_error_condition,difference_mean,cohens_d,statistic,p_value,p_value_holm,significant_0_05_holm,method,note

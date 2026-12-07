@@ -1,0 +1,5 @@
+engine,image_condition,samples,defects_per_sample,negation_drop_total,negation_drop_per_sample,negation_insert_total,negation_insert_per_sample,numeric_corruption_total,numeric_corruption_per_sample,token_split_total,token_split_per_sample,token_merge_total,token_merge_per_sample,content_omission_total,content_omission_per_sample,empty_output_total,empty_output_per_sample
+rapidocr,preprocessed,40.0,0.375,3.0,0.075,0.0,0.0,0.0,0.0,1.0,0.025,0.0,0.0,11.0,0.275,0.0,0.0
+rapidocr,raw,40.0,1.15,1.0,0.025,0.0,0.0,0.0,0.0,0.0,0.0,44.0,1.1,1.0,0.025,0.0,0.0
+tesseract,preprocessed,40.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+tesseract,raw,40.0,0.525,1.0,0.025,0.0,0.0,2.0,0.05,0.0,0.0,0.0,0.0,18.0,0.45,0.0,0.0

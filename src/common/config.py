@@ -25,7 +25,12 @@ VALID_ANSWER_CATEGORIES: tuple[str, ...] = (
     "incorrect_negated",
     "incorrect_offtopic",
 )
-VALID_IMAGE_CONDITIONS: tuple[str, ...] = ("raw", "preprocessed")
+VALID_IMAGE_CONDITIONS: tuple[str, ...] = (
+    "raw",
+    "preprocessed",
+    "prep_gray",
+    "prep_binary",
+)
 VALID_NORM_MODES: tuple[str, ...] = ("meaning_preserving", "naive")
 
 ANNOTATIONS_COLUMNS: tuple[str, ...] = (

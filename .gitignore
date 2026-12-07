@@ -5,3 +5,17 @@ __pycache__/
 venv/
 .pytest_cache/
 .DS_Store
+.freebuff/
+
+# Exclude raw prediction dumps & LSA caches in results/ (keep summary CSVs, JSONs, and PNG plots)
+results/ai_predictions.csv
+results/**/ai_predictions.csv
+results/lsa_backend/
+
+# Exclude downloaded external Hugging Face datasets (fetch locally via scripts/fetch_real_datasets.py)
+data/.downloads/
+data/real_ocr/
+data/real_asag/
+
+# Keep documentation / PDFs local-only (not pushed to remote dev branch)
+docs/

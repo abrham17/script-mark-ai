@@ -1,0 +1,4 @@
+scope,key,n,mae_norm,mae_marks,exact_agreement_rate,within_0_10_rate,max_disagreement_norm,pearson_r,spearman_rho
+overall,all,6,0.05416666666666666,0.25,0.5,0.8333333333333334,0.125,0.9844114123913958,0.8932596002688613
+question,Q01,4,0.049999999999999996,,,,,0.9948392715519578,0.9486832980505139
+question,Q02,2,0.0625,,,,,,

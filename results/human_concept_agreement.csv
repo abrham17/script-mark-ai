@@ -1,0 +1,7 @@
+concept_id,n,positive_rate,cohens_kappa,status
+Q01_C1,6,0.5,,unavailable: single consensus label set in contract
+Q01_C2,6,0.5,,unavailable: single consensus label set in contract
+Q01_C3,6,0.3333333333333333,,unavailable: single consensus label set in contract
+Q02_C1,6,0.16666666666666666,,unavailable: single consensus label set in contract
+Q02_C2,6,0.16666666666666666,,unavailable: single consensus label set in contract
+Q02_C3,6,0.16666666666666666,,unavailable: single consensus label set in contract

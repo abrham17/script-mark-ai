@@ -1,0 +1,95 @@
+{
+  "annotations": "data/synthetic/annotations.csv",
+  "conditions": [
+    "raw",
+    "preprocessed"
+  ],
+  "empty_outputs": 0,
+  "engine_availability": [
+    {
+      "available": true,
+      "engine": "tesseract",
+      "line_level": false,
+      "reason": "available"
+    },
+    {
+      "available": true,
+      "engine": "rapidocr",
+      "line_level": false,
+      "reason": "available"
+    },
+    {
+      "available": false,
+      "engine": "easyocr",
+      "line_level": false,
+      "reason": "dependencies missing"
+    },
+    {
+      "available": false,
+      "engine": "paddleocr",
+      "line_level": false,
+      "reason": "dependencies missing"
+    },
+    {
+      "available": true,
+      "engine": "trocr_handwritten",
+      "line_level": true,
+      "reason": "available (microsoft/trocr-small-handwritten)"
+    }
+  ],
+  "engines": [
+    "tesseract",
+    "rapidocr"
+  ],
+  "failures": [],
+  "generated_at_utc": "2026-12-06T10:58:54+00:00",
+  "images_dir": "data/synthetic/raw_images",
+  "missing_images": [],
+  "n_samples": 40,
+  "output": "results/synthetic/ocr_outputs.csv",
+  "output_sha256": "742922969136b8f5175699ad5a641f1b3f428bfb23b95363a6416f7a8cb28f0c",
+  "preprocessing": {
+    "adaptive_threshold": [
+      51,
+      25
+    ],
+    "bilateral": [
+      5,
+      40.0,
+      40.0
+    ],
+    "clahe": [
+      2.0,
+      [
+        8,
+        8
+      ]
+    ],
+    "deskew": [
+      10.0,
+      1.0,
+      0.25
+    ],
+    "ink_threshold": 240,
+    "line_segmentation": [
+      4,
+      8
+    ],
+    "median_kernel": 5,
+    "working_width": [
+      1000,
+      2200
+    ]
+  },
+  "random_seed": 42,
+  "rows": 160,
+  "track": "1-ocr",
+  "versions": {
+    "cv2": "5.0.0",
+    "numpy": "2.4.4",
+    "pytesseract": "0.3.13",
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.26.0"
+  }
+}

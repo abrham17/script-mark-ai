@@ -1,0 +1,814 @@
+sample_id,engine,image_condition,recognized_text,latency_ms
+Q01_SY001,rapidocr,preprocessed,"jou s; sbod pajsanbau ay1 uaum 'sawouy 1o>jsAyd oy tassauppo jonyla dow sajqo) sbod
+res!dent in RAM, a page fault occurs. The operating system ioads the missing page from
+disk and restarts the Instruction.",3011.09
+Q01_SY001,rapidocr,raw,"Page tables map virtual addresses to physical frames.When the requested page is not
+resident in RAM,a page fault occurs.The operating system loads the missing page from
+diskandrestartstheinstruction.",3050.209
+Q01_SY001,tesseract,preprocessed,"Page tables map virtual addresses to physical frames. When the requested page is not
+resident in RAM, @ page fault occurs. The operating system loads the missing page from
+disk and restarts the Instruction.",1401.821
+Q01_SY001,tesseract,raw,"Page tables map virtual addresses to physical frames. When the requested page is not
+resident in RAM, @ page fault occurs. The operating system loads the missing page from
+disk and restarts the instruction.",1754.537
+Q01_SY002,rapidocr,preprocessed,"Each page table entry maps a virtua! page number to a physical frame. A page fault occurs
+when the referenced page is not In physical memory. The Os reads the required page from
+disk storage and re-executes the Instructlon.",2909.787
+Q01_SY002,rapidocr,raw,"Each page table entry maps a virtual page number to a physical frame. A page fault occurs
+when the referenced page is not in physical memory. The Os reads the required page from
+diskstorage andre-executesthe instruction.",2551.327
+Q01_SY002,tesseract,preprocessed,"Each page table entry maps a virtual page number to a physical frame. A page fault occurs
+when the referenced page is not In physical memory. The OS reads the required page from
+disk storage and re-executes the Instruction.
+4
+1
+*",831.83
+Q01_SY002,tesseract,raw,"Each page table entry maps a virtual page number to a physical frame. A page fault occurs
+when the referenced page is not in physical memory. The OS reads the required page from
+disk storage and re-executes the instruction.",1577.197
+Q01_SY003,rapidocr,preprocessed,"Page tables map vlrtual addresses to physicai frames. When the requested page Is not
+resident In RAM, a poge fauit occurs. The operating system loads the misslng page from
+disk and restarts the instructian.",3481.445
+Q01_SY003,rapidocr,raw,"Page tables map virtual addresses to physical frames. When the requested page is not
+resident in RAM,a page fault occurs.The operating system loads the missing page from
+diskandrestartsthe instruction.",2482.059
+Q01_SY003,tesseract,preprocessed,"Page tables map virtual addresses to physical frames. When the requested page Is not              7
+resident In RAM, @ page fault occurs. The operating system loads the missing poge from
+disk and restarts the instruction.                                                                                         i
+1",751.829
+Q01_SY003,tesseract,raw,"Page tables map virtual addresses to physical frames. When the requested page is not
+resident in RAM, @ page fault occurs. The operating system loads the missing page from
+disk and restarts the instruction.",1620.635
+Q01_SY004,rapidocr,preprocessed,"Sn2yo 4no, a6pd v 'swo1, 10>jsAyd 0 o, Jaqwnu a6od jonuja o sdou A,ua aqol s6od y2o3
+when the referenced page Is not in physical memory. The OS reads the requlred page from
+disk storage and re-executes the Instruction.",2519.402
+Q01_SY004,rapidocr,raw,"Each page table entry maps a virtual page number to a physical frame.A page fault occurs
+when the referenced page isnot in physical memory.The OS reads therequired page from
+disk storage andre-executes the instruction.",2880.34
+Q01_SY004,tesseract,preprocessed,"Each page table entry maps a virtual page number to a physical frame. A page fault occurs
+when the referenced page !s not In physical memory. The OS reads the required page from
+disk storage and re-executes the Instruction.",948.97
+Q01_SY004,tesseract,raw,"Each page table entry maps a virtual page number to a physical frame. A page fault occurs
+when the referenced page is not in physical memory. The OS reads the required page from
+disk storage and re-executes the instruction.",1793.651
+Q01_SY005,rapidocr,preprocessed,"ssuppo uo bujss!w 'saiqo) s6od 0a sawouy wvy jo2sAud o1 paddow auo sxsauppo jonuiA
+pspssu a4l saddms s6ouo's Lopuoas 'tno, a6od auompuoy 0 sua66y, Lowaw u,ow u)
+page o erecutlon con continue.",2707.902
+Q01_SY005,rapidocr,raw,"Virtual addresses are mapped to physical RAM frames via page tables.Missing an address
+in main memory triggers a hardware page fault.Secondary storage supplies the needed
+page soexecutioncan continue.",2358.942
+Q01_SY005,tesseract,preprocessed,"Virtual eddresses ore mapped to physical RAM frames via page tobles. Missing an address
+in main memory triggers a hordwore page fault. Secondary storage supplies the needed
+page 60 execution can continue.",701.717
+Q01_SY005,tesseract,raw,"Virtual addresses are mapped to physical RAM frames via page tables. Missing an address
+in main memory triggers a hardware page fault. Secondary storage supplies the needed
+page So execution can continue.",1113.242
+Q01_SY006,rapidocr,preprocessed,"Page tables translate toch virtual address into the physkca! frame that stores It. If the
+accessed page is missing from RAM, a page fault trap Ares. The kernel reads the page in
+from disk before continuing the Instruction.",2660.653
+Q01_SY006,rapidocr,raw,"Page tables translate each virtual address into thephysical frame that stores it.If the
+accessed page is missing from RAM,a page fault trap fires.Thekernel reads the page in
+from diskbeforecontinuing the instruction.",2365.308
+Q01_SY006,tesseract,preprocessed,"Page tables translate each virtual address Into the physical frame that stores It. If the
+accessed page is missing from RAM, a page fault trap fires. The kernel reads the page in
+from disk before continuing the Instruction.",975.442
+Q01_SY006,tesseract,raw,"Page tables translate each virtual address into the physical frame that stores it. If the
+accessed page is missing from RAM, a Page fault trap fires. The kernel reads the Page in
+from disk before continuing the instruction.",1774.549
+Q01_SY007,rapidocr,preprocessed,"The page table translates virtual addresses into physlcal memory frames. A poge fault
+happens whenever the needed page Is not currently resident bn main memory. The
+pajdruaiu, ay, saumsau puo abouos Lopuoy wo, sbod ay say>a, wsg 6uioado
+Instruction.",2620.344
+Q01_SY007,rapidocr,raw,"The page table translates virtual addresses into physical memory frames.A page fault
+happens whenever the needed page is not currently resident in main memory. The
+operating system fetches the page from secondary storage andresumes the interrupted
+instruction.",3092.072
+Q01_SY007,tesseract,preprocessed,"The page table translates virtual addresses into physical memory frames. A poge fault
+happens whenever the needed page Is not currently resident In main memory. The
+operating system fetches the page from secondary storage and resumes the interrupted
+Instruction.",903.747
+Q01_SY007,tesseract,raw,"The page table translates virtual addresses into physical memory frames. A page fault
+happens whenever the needed page is not currently resident in main memory. The
+operating system fetches the page from secondary storage and resumes the interrupted
+instruction.",1444.127
+Q01_SY008,rapidocr,preprocessed,"Page tables translate each virtual address into the physical frame that stores It. If the
+accessed page is mlsslng from RAM, a page fauit trap fres. The kermel reads the page In
+from disk before continulng the Instructlon.",2507.254
+Q01_SY008,rapidocr,raw,"Page tables translate eachvirtual address into the physical frame thatstoresit.If the
+accessed page is missing from RAM,a page fault trap fires.The kernel reads the page in
+from diskbeforecontinuing the instruction.",2221.817
+Q01_SY008,tesseract,preprocessed,"1
+Page tables translate each virtual address into the physical frame that stores It. If the
+accessed page Is missing from RAM, a page fault trap fires. The kernel reads the page in
+from disk before continuing the Instruction.",230.96
+Q01_SY008,tesseract,raw,"Page tables translate each virtual address into the physical frame that stores it. If the
+accessed page is missing from RAM, a page fault trap fires. The kernel reads the page in
+from disk before continuing the instruction.",633.743
+Q01_SY009,rapidocr,preprocessed,":ou s; shod pajsanbau 2y) uaym sawoyy 1oyjsAyd o, sassauppo 1onyia dow sajqo, s6od
+resldent ln RAM, a page fault occurs. Hardware status flags record that an address
+translatlon occurred.",2219.287
+Q01_SY009,rapidocr,raw,"Page tables map virtual addresses to physical frames. When the requested page is not
+resident in RAM,a page fault occurs.Hardware status flagsrecord that an address
+translationoccurred.",2100.101
+Q01_SY009,tesseract,preprocessed,"Page tables map virtual addresses to physical frames. When the requested page ! not
+resident In RAM, a page fault occurs. Hardware status flags record that an address                 }
+translation occurred.                                                                                                                                ,",212.931
+Q01_SY009,tesseract,raw,"Page tables map virtual addresses to physical frames. When the requested page is not
+resident in RAM, a page fault occurs. Hardware status flags record that an address
+translation occurred.",460.747
+Q01_SY010,rapidocr,preprocessed,"tsauppo uo 6ujss!y 'ssqo! s6od oμ sswosy wyy (ojs<yd o) paddow aup sassauppo jony!A
+sa:opdn liun juaws6ouow Aowaw aul 'ynoy s6od auompuoy 0 sua66yn, Aowsw ujow v
+me' adata bits on the entry.",2425.283
+Q01_SY010,rapidocr,raw,"Virtual addresses are mapped to physical RAM frames via page tables. Missing an address
+in main memory triggers a hardware page fault. The memory management unit updates
+metadatabitson the entry",2500.82
+Q01_SY010,tesseract,preprocessed,"Virtual addresses are mapped to physical RAM frames via page tables. Missing an address
+in main memory triggers a hardware page fault. The memory management unit updates
+metadata bits on the entry.
+\",508.227
+Q01_SY010,tesseract,raw,"Virtual                                                               S ee
+ee ee eee S
+are                                                                                     - cae
+oe es ae oo   : ss :
+ee ing ona mata :
+ee oo ne t, eeick  oe S
+eons 2. via pa oe oe :
+Oe Owe iss a oe ee     eee ee  an  gerne noe oS a
+oo . so   The memory
+Se ae NRCS       ten t. The n nt oe ee oe S
+oe ee  . The ee Bee oe S, -
+:      co    | to  og 60 e fault. a oo |
+ee     oe     Edie 8 See ks  wee Dee oe
+:          Res  ah  foe oe SO ,
+vi riggers 8 : oo — | =
+he entry, oo — —
+in mem Sy  the  casi. — ae a a ee ee a a
+ee ee oe i. oe
+:     a,      — ey, ee oo  : ee .
+:       eae     ss 8 ae ae oo a
+:      aoe oe oe ae a.
+(          :    a   co  oe 8 i: 8 oo a
+:     :    Pe   oF aed ae | cee ae a.
+oo ae : _
+. — a oe 2  ae
+oo a a —
+‘       :   a es % ae oe | a
+oe    <     ae be Ree oe — : .
+ee   ey, oo oe .
+2         ae oe
+oP  2 ae 2 co oo
+|      |     - i
+hoes a oo - oe -",4004.928
+Q01_SY011,rapidocr,preprocessed,"Page tables map virtua! addresses to physical frames. When the requested page is not
+residemt Ihn RAM, a page fault occurs. Hardwart status flags record that an address
+translatlon occurred.",2249.827
+Q01_SY011,rapidocr,raw,"Page tablesmap virtual addresses to physical frames.When the requested page is not
+resident in RAM,a page fault occurs.Hardware status flagsrecord that an address
+translationoccurred.",2386.54
+Q01_SY011,tesseract,preprocessed,"Page tables map virtual addresses to physical frames. When the requested page Is not
+resident in RAM, a page fault occurs. Hardware status flags record that an address
+translation occurred.",705.27
+Q01_SY011,tesseract,raw,"Page tables map virtual addresses to physical frames. When the requested Page is not
+resident in RAM, a page fault occurs. Hardware status flags record that an address
+translation occurred.",1019.344
+Q01_SY012,rapidocr,preprocessed,"Poge tables translate eoch virtual address into the physical frame that stores it. If the
+accessed page Is missing from RAM, α page Iault trap fres. The memory management unit
+updates metodata blts on the entry",1729.976
+Q01_SY012,rapidocr,raw,"Page tables translate each virtual address into thephysical frame that stores it.If the
+accessed page is missing from RAM,a page fault trap fires.Thememory management unit
+updatesmetadata bits on the entry.",2172.014
+Q01_SY012,tesseract,preprocessed,"Page tables translate each virtual address into the physical frame that stores it. If the
+accessed page Is missing from RAM, a page fault trap fires. The memory management unit
+updates metadata bits on the entry",218.992
+Q01_SY012,tesseract,raw,"Page tables translate each virtual address into the physical frame that stores it. If the
+accessed page is missing from RAM, a page fault trap fires. The memory management unit
+updates metadata bits on the entry.",657.128
+Q01_SY013,rapidocr,preprocessed,"Poge tables do not mop virtual addresses to physlcal frames. A page fault is raised
+exclusively lf the requested page already slts In RAM. The operatlng system never loads
+the poge from disk and does not resume the Instructlon.",2457.527
+Q01_SY013,rapidocr,raw,"Page tables do not map virtual addresses to physical frames. A page fault is raised
+exclusively if the requested page already sits in RAM.The operating system never loads
+the page from disk and doesnotresume the instruction.",2160.782
+Q01_SY013,tesseract,preprocessed,"Page tables do not map virtual addresses to physical frames. A page fault is raised
+exclusively If the requested page already sits In RAM. The operating system never loads
+the page from disk and does not resume the Instruction.
+1
+1",257.32
+Q01_SY013,tesseract,raw,"Page tables do not map virtual addresses to physical frames. A page fault is raised
+exclusively if the requested page already sits in RAM. The operating system never loads
+the page from disk and does not resume the instruction.",542.597
+Q01_SY014,rapidocr,preprocessed,"Vlrtua! oddresses are rever mopped to physical frames by a page table. A page fault
+occurs only when the referenced page is aiready present in physica! memory. The kernel
+refuses to fetch the poge from dlsk and never restarts the lnstructlon.",1472.271
+Q01_SY014,rapidocr,raw,"Virtual addresses are never mapped to physical frames by a page table. A page fault
+occurs only when the referenced page is already present in physical memory. The kernel
+refuses to fetch thepage from disk and neverrestarts the instruction.",1506.424
+Q01_SY014,tesseract,preprocessed,"Virtual addresses are never mopped to physical frames by @ page table. A page fault
+occurs only when the referenced page is already present in physical memory. The kernel            i
+refuses to fetch the poge from disk and never restarts the instruction.",519.598
+Q01_SY014,tesseract,raw,"Virtual addresses are never mapped to physical frames by a page table. A page fault             -
+occurs only when the referenced page is already present in physical memory. The kernel           :
+refuses to fetch the Page from disk and never restarts the instruction.                                   :",1204.922
+Q01_SY015,rapidocr,preprocessed,"A page table carnot associate virtua! pages with physical frames. A page faul? only occurs
+when the accessed poge Is already stored in RAM. The Os kerrel falls to reod the page
+from disk ond cancels the instructlon.",1911.901
+Q01_SY015,rapidocr,raw,"A page table cannot associate virtual pages with physical frames.A page fault only occurs
+when the accessed page is already stored in RAM.The Oskernel fails to read the page
+from disk and cancels the instruction.",1652.202
+Q01_SY015,tesseract,preprocessed,"A page table cannot associate virtual pages with physical frames. A page fault only occurs        ;
+when the accessed page Is already stored in RAM. The OS kernel fails ta read the page               '
+from disk and cancels the instruction.                                                                                        .",242.931
+Q01_SY015,tesseract,raw,": a en   ean re
+By ai oe a os Wea  dete oo G
+ae oo ee “a . /
+t      iate                      ce - . page x ae  . ce ae
+sae oo ee gone ne | en =
+ca aa a iq tees   rete oe a oo |
+oe oe | ce    sets oe | [
+seis oe ram   ea ro oe 4
+a woe  oe  sic eases oe ee _ :
+2  .        =  = oe : Loe oe oo oe 5
+'        oo      aud    oe oe oF oe :
+:      S     hiolee    es ae _ — co. :
+fy                          as     os Ce oo oD  ed ee ae oe :
+ae           a a oe a
+:      ee — S oo oe a   oo
+ee,        e instructio oo oS oe a :
+:          a oe oe — eee ASS Oe coe oe : 2
+eo a ee oo a
+from disk       io    oo a oo oe
+.     meets      Sea cae ae ek oe Sate   aes mre Lees ua ey anes . -
+fhe      a ee oe ae ae a es  —.  :
+oe oe oe oe oO
+:       o  ce — Ss Lee ae   — 7. he
+oe oe ae 7) _ a oe
+2. oo.  = a 8
+‘     ee. =   : aS a — -
+*           ae coe eee Pose eae  SF
+oe  ee  Coe cee oe a :
+:                           ree car    a tes See ony Be Ae SS
+z             Bs 8  aS : ae ee
+é    Pee: oe, ee 2 —",1854.713
+Q01_SY016,rapidocr,preprocessed,"Virtual addresses are never mapped to physical frames by a page table. A page fauit
+[awax aul 'owsw josjsAyd u sussaud (poajo s sbod paouauajau sya uaym Xjuo snyso
+refuses to fetch the poge from disk and never restarts the lnstruction.",2054.764
+Q01_SY016,rapidocr,raw,"Virtual addresses are never mapped to physical frames by a page table.A page fault
+occurs only when the referenced page is already present in physical memory. The kernel
+refuses to fetch thepage from disk and neverrestarts theinstruction.",2028.853
+Q01_SY016,tesseract,preprocessed,"Virtual addresses are never mapped to physical frames by a page table. A page fault                ‘
+occurs only when the referenced page is already present in physical memory. The kernel            :
+refuses to fetch the page from disk and never restarts the instruction.                                      ;",328.544
+Q01_SY016,tesseract,raw,"Virtual addresses are never mapped to physical frames by a page table. A page fault
+occurs only when the referenced page is already present in physical memory. The kernel
+refuses to fetch the page from disk and never restarts the instruction.",744.803
+Q01_SY017,rapidocr,preprocessed,The mitochondrla produces ATp through oxidative phosphorylation in the cell.,1530.066
+Q01_SY017,rapidocr,raw,The mitochondria produces ATP through oxidative phosphorylation in the cell.,1585.431
+Q01_SY017,tesseract,preprocessed,The mitochondria produces ATP through oxidative phosphorylation in the cell.,194.284
+Q01_SY017,tesseract,raw,"Hee a -
+aie oS   oe
+- oe — Se oe Le ee
+The mitochondria prod                         — — i ae Oo -
+Re ei cee    oe oe es | ee oe  :
+— : Pn 7 ain eae 2 oe ee Se 3
+a Pt os oe TY. né Sena :   a. oe oe 4 :
+BOs ee oe oe   thro tees oe  oe ee - 7
+a     ae ATP thr ae - S  a a
+s    ne Lee       etoile 8 oe    eS    aes a   a
+os     8 ae  pr ee Cee — L
+a      ritochonc oe. oe SS a oo oO -
+3              ees  ee ee ae Rete oe ce ages Sees Sas  fore nee oo. ee ae a ae
+os  es bakiene a ee oe oe  _ a  .
+D    ee  ae Lane eo ae aoe eS a: ae ee | | 2
+: : ] a. oo 8 ae
+ee 2 ee .
+.  - S : ee  ee ny  a — aes
+ce     eee oe ae oe ee ee  oe oe - _ a
+ee    eee  fore pers ee ee AWG nae eee   ee ee oes — oo 7.
+eee  ee   ee Cae — ee °  ate  a. fo a a  :
+eae  Sea ee a ee 7 a
+ee    oo oe oe 2 a8 .
+pee 8 oe — . -
+.      cos eee oe eS es oe ao ee ee eae  Paes, ee ee — a a
+oe oo oo ok . a —  :
+2       ee   oe Soe oo oo . oe  6 a a — See
+os ee    a ae oo a a
+oe Se a oe ee a
+SS  ead De oe a.
+ae   Se oo 7 -
+ne  fee oe 8 oe
+See ee ee   S oo Se oS Bee oS OS -
+Belge oe  See [oe ee .",4891.743
+Q01_SY018,rapidocr,preprocessed,A hash table stores key value pairs using a hash function and chaining.,800.034
+Q01_SY018,rapidocr,raw,A hash table stores key value pairs using a hash function and chaining.,937.998
+Q01_SY018,tesseract,preprocessed,A hash table stores key value pairs using a hash function and chaining.,161.774
+Q01_SY018,tesseract,raw,"Ce re ae SS rr——“‘“‘“‘“‘#OCOU oo
+:          oy       oo ee er a ee ee .
+:   ee cusing hehe ee
+:    oe —,r—“‘<RC. oe
+ke    Te pee ee eos   eee hr ee   :
+De oe a rr  Q
+:    se    Oe a ae ee he eRe eee a
+:    foe    Se oe ee — -    —
+Be eo —
+rrr ee 2 0
+eee Ce  oe eee
+oe     Se 3 oo Se
+,r”r”-—C SS rr———“‘“‘O‘C ‘(RS
+Se Ce ee oe
+ae         Oe 8  eo eee ae
+ae     ae ee Oe A ee eres CAO ere ee oe
+;       Ce ee  ey ae oe ae   oy
+(ou ees         eters Tet ee ae Per ae ene — 8
+SO es ae a! Se Le oo rr  :
+ee ee ee a
+ee DC Fc oe
+=    z   Se a ne Gee eae Pe",3180.604
+Q01_SY019,rapidocr,preprocessed,The French Revoiution began in 1789 and reshaped European politlcs.,1128.001
+Q01_SY019,rapidocr,raw,The French Revolution began in 1789 and reshaped European politics.,943.769
+Q01_SY019,tesseract,preprocessed,"t
+The French Revolution began in 1789 and reshaped European politics.",160.583
+Q01_SY019,tesseract,raw,"os                                                 i ae
+oe - pe 5
+oS ce ee — a ne a4
+soaks 8 2 ee | a ee es cae  oe ee
+Arcee 2S Bee oo : o :
+oe oped Es Cl .
+oe  pe 8 oo 4 |
+atte oes 5 i ae   res oe fe    cee ee oF . ,
+oe es ee oe   ar oe i é    nee fae   ee aS a :  | :
+epsinces oe wg a . : |
+oo oe : in oe ee oe : : :
+— So8 2 SS    a a oe 7 /
+ne         a Lo     Se a So oer a oe ee oe oe aS 2
+oe   Kea oe 3 — oo. 2 - a oe 3 ] :
+ee   nee ye  oe oo —  - _ . :
+The        aes . vi ee oe. moe soe ce  Soe  S   ey oo ee oS 7  : /
+oe  Fi   oe | oe ao oo — |
+:       Sie ee oe g   Fees pa oe bene Bae  a . . |
+eo ee  —  a _—
+oe ae  coe cS .  _ . .
+- -  - —  oe oo oo a
+es  Fe cos ee a Le | oe ae  aS oe a
+eee oe ae oe Bae oe oe oF  oe oo oF
+:   :   a Fe a - . —
+:  ce a 2 Lee oe a a io |
+eee  %  Be Hae oF a ae Se
+;   oe oe oe 8 :  7
+:   a - -
+oe  an ee We ae . oe
+a       Aas ak BON Be ex  Pee co oe
+28 eee   ee Se ee a ee",2288.883
+Q01_SY020,rapidocr,preprocessed,Relational database normalization eliminates transitive functional dependercies.,936.069
+Q01_SY020,rapidocr,raw,Relational database normalization eliminates transitivefunctional dependencies.,998.909
+Q01_SY020,tesseract,preprocessed,"Relational database normalization efiminates transitive functional dependencies.                      ;
+;",167.811
+Q01_SY020,tesseract,raw,"So So
+a So  ee    :
+oo ce    — ;    |
+ee oii ncies. —      |
+ee oo ‘ic en tele oo
+R ational database               _ serene  ee RO fe oo   Se
+i 8 ee eae vi  oo - ce   a
+os ser cinnam eS — ae — So
+ane oe ae  hee St oe : 2 :    :
+fe ee oo ninate Sve ee . oe    Z
+al    ee oe oe  imi Bi aes os   Ue oe —  :
+oe ge as.  oo a — S oo
+oe ee  oe  ae oo Lo 2
+af     ine  ee ce ae — es oe oo | .
+ee  ne oe — oe   ee os oo = oS ao
+Pcs   ae ee ao oe : oS a
+| oe —  _ |
+. a : i aS oe  ee  :
+Soe oe oo a i   -
+es   Cae Coe ee oe ig ae hes oe es Boe — oe :   :  2
+7 a — So . S a  :
+:      a oe ae ee . a oe oe —
+eee    Se os oe oe oe : 2  :  |
+es    ae ee ces oe oo      ee oe So es a  a .
+oe  re eo . eee oe a : -  :
+:       a. e 8 oe a. — ee es
+:    g          roe  pes ore ee eS nk Sees  oe ee oe : - 2.
+:       oe oe ees oe oo a oe a 8 es
+A oe oe .
+ee  oo Sl
+.. . a poe
+:     ee :   oe oo :
+5          i    ce S oe Vries",3472.119
+Q02_SY021,rapidocr,preprocessed,"Binary search requires the Input array to be sorted One midpoint check discards half of
+the candidate reglon. Repeated halving gives O(log n) worst-case time complexity.",1405.87
+Q02_SY021,rapidocr,raw,"Binary search requires the input array to be sorted.One midpoint check discards half of
+the candidate region. Repeated halving gives O(log n) worst-case time complexity.",1727.988
+Q02_SY021,tesseract,preprocessed,"Binary search requires the Input array to be sorted One midpoint check discards half of
+the candidate region. Repeated halving gives O(log n) worst-case time complexity.",275.733
+Q02_SY021,tesseract,raw,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate region. Repeated halving gives O(log n) worst-case time complexity.",489.712
+Q02_SY022,rapidocr,preprocessed,"Blnary vearch depends on the input array already being sorted. Each comparison
+eliminates half of the remalning search lnterval. Halving the candidate range repeatedily
+produces O(log n) worst case cost.",1623.396
+Q02_SY022,rapidocr,raw,"Binary search depends on the input array already being sorted. Each comparison
+eliminates half of theremaining search interval.Halving the candidate range repeatedly
+producesO(logn)worst-casecost.",1647.125
+Q02_SY022,tesseract,preprocessed,"Binary search depends on the input array already being sorted. Each comparison
+eliminates half of the remaining search Interval. Halving the candidate range repeatedly
+produces O(log n) worst-case cost.",221.746
+Q02_SY022,tesseract,raw,"Binary search depends on the input array already being sorted. Each comparison
+eliminates half of the remaining search interval. Halving the candidate range repeatedly
+produces O(log n) worst-case cost.",510.631
+Q02_SY023,rapidocr,preprocessed,"Binary search requires the input array to be sorted. Ore midpoint check discards ha!f of
+the candidate region. Repeated haiving gives O(log n) worst-case time complexity.",1889.172
+Q02_SY023,rapidocr,raw,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate region. Repeated halving gives O(log n) worst-case time complexity.",1735.181
+Q02_SY023,tesseract,preprocessed,"Binary search requires the input array to be sorted. One midpoint check discards half of           '
+the candidate region. Repeated halving gives O(log n) worst-case time complexity.",251.895
+Q02_SY023,tesseract,raw,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate region. Repeated halving gives O(log n) worst-case time complexity.",416.293
+Q02_SY024,rapidocr,preprocessed,"Binary search depends on the input array aireody being sorted. Each comparison
+eliminates half of the remaining search interval. Ha?vlng the candido?e range repeated!ly
+producei O(iog n) worst-case cost.",1955.031
+Q02_SY024,rapidocr,raw,"Binary search depends on theinput array already being sorted.Each comparison
+eliminates half of theremaining search interval.Halving the candidaterange repeatedly
+produces O(logn)worst-casecost.",1643.107
+Q02_SY024,tesseract,preprocessed,"Binary search depends on the Input array already being sorted. Each comparison
+eliminates half of the remaining search interval. Halving the candidate range repeatedly
+produces O(log n) worst-case cost.",283.921
+Q02_SY024,tesseract,raw,"Binary search depends on the input array already being sorted. Each comparison
+eliminates half of the remaining search interval. Halving the candidate range repeatedly
+produces O(log n) worst-case cost.",604.762
+Q02_SY025,rapidocr,preprocessed,"Binary search assumes the collectlon has already been sorted beforehand. Testing the
+midpolnt spllts the active range In two and drops one side. Because the interval shrinks by
+two, at most log2(n) checks hoppen.",2550.504
+Q02_SY025,rapidocr,raw,"Binary search assumes the collection has already been sorted beforehand. Testing the
+midpoint splits the active range in two and drops one side. Because the interval shrinks by
+two,atmostlog2(n)checkshappen.",1713.472
+Q02_SY025,tesseract,preprocessed,"4
+Binary search assumes the collection has already been sorted beforehand. Testing the              :
+midpoint splits the active range In two and drops one side, Because the interval shrinks by        ,
+two, at most log2(n) checks happen.                                                                                           .
+S",278.304
+Q02_SY025,tesseract,raw,"Binary search assumes the collection has already been sorted beforehand. Testing the
+midpoint splits the active range in two and drops one side. Because the interval shrinks by
+two, at most log2(n) checks happen.",610.596
+Q02_SY026,rapidocr,preprocessed,"Binary search only works when the eiements are aiready ordered. Every probe discards
+half of the candidate elements. Thls repeated halving means at most log2(n) probes are
+meeded.",2192.778
+Q02_SY026,rapidocr,raw,"Binary search only works when the elements are already ordered.Every probe discards
+half of the candidate elements.This repeated halving means at most log2(n) probes are
+needed.",1727.289
+Q02_SY026,tesseract,preprocessed,"Binary search only works when the elements are already ordered. Every probe discards
+half of the candidate elements. This repeated halving means at most log2(n) probes are
+needed.",216.737
+Q02_SY026,tesseract,raw,"Binary search only works when the elements are already ordered. Every probe discards
+half of the candidate elements. This repeated halving means at most log2(n) probes are
+needed.",473.068
+Q02_SY027,rapidocr,preprocessed,"The array must be ln sorted order before binary search can be applied. The search space 1s
+halved after each comparison wlth the midpoint. Becouse the interval holves each time,
+the worst case ls O(log n).",2186.123
+Q02_SY027,rapidocr,raw,"The array must be in sorted order before binary search can be applied.The search space is
+halved after each comparison with the midpoint.Because the interval halves each time,
+theworstcase is O(logn).",1980.123
+Q02_SY027,tesseract,preprocessed,"The array must be in sorted order before binary search can be applied. The search space is
+halved after each comparison with the midpoint. Because the interval halves each time,
+the worst case Is O(log n).",293.102
+Q02_SY027,tesseract,raw,"The array must be in sorted order before binary search can be applied. The search space is
+halved after each comparison with the midpoint. Because the interval halves each time,
+the worst case is O(log n)-",499.948
+Q02_SY028,rapidocr,preprocessed,"Binary search only works when the elements are aireody ordered. Every probe discards
+half of the candidate elements. This repeated halving means at most log2(n) probes are
+meeded.",2697.12
+Q02_SY028,rapidocr,raw,"Binary search only works when the elements are already ordered. Every probe discards
+half of the candidate elements. This repeated halving means at most log2(n) probes are
+needed.",2225.363
+Q02_SY028,tesseract,preprocessed,"Binary search only works when the elements are already ordered. Every probe discards
+half of the candidate elements. This repeated halving means at most log2(n) probes are
+needed.",322.555
+Q02_SY028,tesseract,raw,"Binary search only works when the elements are already ordered. Every probe discards
+half of the candidate elements. This repeated halving means at most log2(n) probes are
+needed.",609.989
+Q02_SY029,rapidocr,preprocessed,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate region. The algorithm returns a failure sentlnel when the bounds cross.",1591.737
+Q02_SY029,rapidocr,raw,"Binary search requires the input array to be sorted.One midpoint check discards half of
+the candidate region.The algorithm returns a failure sentinel when the bounds cross.",1649.925
+Q02_SY029,tesseract,preprocessed,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate region. The algorithm returns a failure sentinel when the bounds cross.",341.393
+Q02_SY029,tesseract,raw,"ae es ore ee ee
+tiene noi anaes: ee Sat ey Rs ae oo
+es — oo
+na Sas folate eae aa Se, ee oe a half o' Co
+heave Oo  ee  a Fase. iscards Ripihe e a
+ee ee hec! ee
+:   bee    sae   és       ae ans   lure   7       oo  Bae   eee,
+lary search requires th ins     a — - Z
+Binary search region eS ee
+a    :       € region SC oe oe ee —
+the candidate   Pa ee ee ey oe ee C0
+ee    oe   aes Se a 5 ee — 2
+ee cae  Fe Ee
+8 oe oe : — a
+ee ae oe : oe. —
+ee  es eee — oe ee ee oe
+ee. ee ee — oo Fe Cre
+:       oe       ee as Se —  goes fee oe pe ee
+=           oo oe Sr :
+:        :     eee    Ie ene. peer ee Pee Aa ee ee is
+oS        :       MS      opens  Benes Sere  pe Soe e ane Se foes oe ee ae
+:     Se ee 2 — oe —
+8 a a Fe
+oe a 2 oe oo ee
+ee  Ce oe oe a a oe
+;                Se  — ee oe  oo CS a
+See     oe       ye ee Co ee oo. oe ae ED
+:             Ses  oe  DE, ee Dea sl oe
+2  a a Peas
+:   p          ce    eae Pee Hee Soar eee — Ue uae ee",6463.84
+Q02_SY030,rapidocr,preprocessed,"s, bu!lsa1 'puoyauojaq payos uasq Xpoaujo soy uojiysjoy ay, sawnsso yuoss Lou!g
+midpoint splits the octive range In two and drops one side. Index pointers converge until
+the target positlon Ig Isolated.",2775.789
+Q02_SY030,rapidocr,raw,"Binary search assumes the collection has alreadybeen sorted beforehand.Testing the
+midpoint splits the active range in two and drops one side.Index pointers converge until
+thetargetposition isisolated.",1918.491
+Q02_SY030,tesseract,preprocessed,"Binary search assumes the collection has already been sorted beforehand. Testing the
+midpoint splits the active range In two and drops one side. Index pointers converge until
+the target position Is Isolated.",382.341
+Q02_SY030,tesseract,raw,"Binary search assumes the collection has already been sorted beforehand. Testing the
+midpoint splits the active range in two and drops one side. Index pointers converge until
+the target position is isolated.",707.115
+Q02_SY031,rapidocr,preprocessed,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate reglon. The algorlthm retums a failure sentlnel when the bounds cross.",1861.667
+Q02_SY031,rapidocr,raw,"Binary search requires the input array to be sorted. One midpoint check discards half of
+the candidate region.The algorithm returns a failure sentinel when the bounds cross.",2560.127
+Q02_SY031,tesseract,preprocessed,"Binary search requires the input array to be sorted. One midpoint check discards half of           ,
+the candidate region. The algorithm returns @ failure sentinel when the bounds cross.",943.69
+Q02_SY031,tesseract,raw,"Pasa oe
+Pahoa ts oe a halt « af 7.
+Spee ene oe ee ee oe  as re
+ie oe etc  ae Is cros oe :
+faye oe ridpo! ui oe oun oo S
+oe pe see . One mi BESS en the S  oo. ae ee oe
+ee if a ee   ee iw a :
+ee ae oe oe to bi oe Sel nee co —
+ae    ee nee  ¢ ae  _— Ce aoe es . _ .
+i     oo. oe he input jae hm returns:
+inary search           ae ene  P ee ae ee a ee See ee ee oo |
+f!      Sea Ge    :         ee Re     one oo a oe - oe
+|          ne a oe eo   ae oe oe
+:               ae      ace ae . of oo oe a
+as     5 es — a 7
+Binary se0F  © regio eo oe . | a
+:          oe oe   ce oe Ls — a -
+ies    aye    ee ae eee es, oe ae ence ee ees  ce     ee ce vy eee Le oe
+;       Z    ares OS  ee ee aoe ee oo : oo
+oo ee a ee ee Se i
+:    eo oe oe fe a
+S         oe eee  ae oo  8 a ee -
+ue  ce ees   a es eee eee   aie ere oe a . :
+- ] ne oe - oe ae oo
+oo      oo oe oS oe Se a
+-     eee ve 2 ot oo —
+me   se    as oe sc — ee
+i          eG  oe Pee oe eas ns a  Pee a
+oo ee oo. ee oo oo oF
+:            oe   fs ae e oe oo y ae oe
+ee   oe oe a. —
+ae  a  : oe i a. oe ,
+:     cae       oo — :
+on   :   oe  Bae eS ee",25594.605
+Q02_SY032,rapidocr,preprocessed,"Binary search only works when the elerments are aiready ordered. Every probe discards
+half of the candidate elements. Index polnters converge untii the target position ls
+Isolated.",2380.036
+Q02_SY032,rapidocr,raw,"Binary search only works when the elements are already ordered. Every probe discards
+half of the candidate elements.Index pointers converge until the target position is
+isolated.",2263.462
+Q02_SY032,tesseract,preprocessed,"Binary search onty works when the elements are already ordered. Every probe discards             ;
+half of the candidate elements. Index pointers converge until the target position is
+Isolated.                                                                                                                                                      ;",583.798
+Q02_SY032,tesseract,raw,"Anite |
+oe oo ae ee
+ot Se Ee eee ce 2
+a . cde   E siaabae fe  Pe:
+eae  oe . Koni
+2 os ery | oo & ae =
+3) oe leone a pt csova ee Oo   oo : a  .
+sere: ee ee oH ee Foe   Oe!   Ser 4 oe - .
+eh ea 7   .  ae |
+ee ee  eee oF
+ea ee) ee oe ents ar Oe   ib Rana    oe ae  a - :
+f of th       ii ’  , | | i the @    tere cor er’  oe oo [3
+oe Ca tg    ee   sues oS So an  . :
+:       oe ao      oe   . ce oe
+;    = =  : a a a :
+:       TE Cee ee    oo ae o.
+of tl ee a So -— a.
+olated.  ee 2 oe oe ao a a. -
+a So a :
+a      oe ee a oo — a
+:   a   Ete      -  a. es aes — ee x oF
+E           oo co a oe oe oe oe oe 2
+:                z               So  oe See cee Ge      :       oS.  a se oe :
+oo oe a a oe a —
+2                2    a   oo  Pee 2 oo. Pa ee Sigs oe
+é                   os   Boe ee es ee . - ce
+| 2 Bey  ees Ee ee
+fs    eee   oe Ae 2 —  - -
+2       :    8 . oo
+os OTS ae ee Lo :",8675.605
+Q02_SY033,rapidocr,preprocessed,"Binary search does not requlre the array to be sorted. No half of the search space Is
+dlscarded; only one entry gets removed each step. This gives O(n) worst-case time
+complexity and does not achleve logarlthmlc time.",2623.93
+Q02_SY033,rapidocr,raw,"Binary search does not require the array to be sorted.No half of the search space is
+discarded; only one entry gets removed each step. This gives O(n) worst-case time
+complexity and doesnot achieve logarithmictime.",2857.492
+Q02_SY033,tesseract,preprocessed,"Binary search does not require the array to be sorted. No half of the search space Is
+discarded; only one entry gets removed each step. This gives O(n) worst-case time
+complexity and does not achleve logarithmic time.",566.071
+Q02_SY033,tesseract,raw,"Binary search does not require the array to be sorted. No half of the search space is
+discarded; only one entry gets removed each step. This gives O(n) worst-case time
+complexity and does not achieve logarithmic time.",1492.412
+Q02_SY034,rapidocr,preprocessed,"Birary search works normaily without sorting the elements frst. Each comparison fails to
+reduce half of the search interval and drops only one element. Repeated haiving fails to
+reach logarithmic compiexity and remains O(n).",2312.024
+Q02_SY034,rapidocr,raw,"Binary search works normally without sorting the elements first. Each comparison fails to
+reduce half of the search interval and drops only one element. Repeated halving fails to
+reach logarithmiccomplexity andremainsO(n).",2204.221
+Q02_SY034,tesseract,preprocessed,"Binary search works normally without sorting the elements first. Each comparison fails to
+reduce half of the search Interval and drops only one element. Repeated halving fails to
+reach logarithmic complexity and remains O(n).",744.008
+Q02_SY034,tesseract,raw,"Binary search works normally without sorting the elements first. Each comparison fails to
+reduce half of the search interval and drops only one element. Repeated halving fails to
+reach logarithmic complexity and remains O(n).",1530.806
+Q02_SY035,rapidocr,preprocessed,"Ordered elements are not needed before oppiying blnary search. At every step. only a
+slngle ltem leaves the candidate lnterval. Halving at each step does not give logarithmic
+time and takes O(n) steps.",2853.683
+Q02_SY035,rapidocr,raw,"single item leaves the candidate interval. Halving at each step does not give logarithmic
+time and takesO(n) steps.",2426.884
+Q02_SY035,tesseract,preprocessed,"Ordered elements are not needed before applying binary search. At every step, only a
+single Item leaves the candidate interval. Halving ot each step does not give logarithmic
+time and takes O(n) steps.
+d
+i
+i",5190.063
+Q02_SY035,tesseract,raw,":      Ss       pee ee cc
+ae    a rr Be ae  ee ee Cs
+Bo        i le ‘me a ts ore ee BInOCy Seareh, OME EN ETY StEP, On1 See
+single ite lacie the candidate interval, Nalving at each stes deas nokanc ok
+:   ie é and take Ss   :   :           ee       ‘@ €acn step does not give logarit    noes SN
+,   biiouy    oF   OE nett Meike AS,  oe tee Se logarithm Cc
+s         4       i    Ye annie ee de cn Ge Pc ee Nee See eee oe eis
+oOo   steps.   er ee PS ONE ae ee oe
+ee         ge       — eee     co ee eo
+:       rl rr ce
+He     ee ae re rr
+a oe ee.  pea,  Sa Eee eae oS ae ora ne Cee ee CO
+:      cs      oo Se
+lr es 2 oe
+BE a       rr rrr—sC COG ea ey ee ee er Se ee
+;    Cee LU oo —
+é      S        :     ere ens   Re ee i ll oe
+fe              ee ee ae e re ee
+Z      ‘|        eee    rrr ues oe
+Oe Se ee ee
+S      oo A ae oe ee See
+:         ee oe Oo oo
+:          BS      pee     ae re ieee ee Ce eee es
+One    :     ee a 0
+ee eee See i — a oe
+a       Ue rts hr a eer = ae Oa
+:         i        a, Seneca nea Re eS ae ae es ees a
+-   Oe a ee
+ee co oe oe co oo
+:        fn — i—is—s—sS",10132.575
+Q02_SY036,rapidocr,preprocessed,"Binary search works normally without sorting the eiements frst. Each comparison fails to
+reduce half of the search lnterval and drops only one element. Repeated halvlng fails to
+reach logarithmlc complexity and remains O(n).",2638.505
+Q02_SY036,rapidocr,raw,"Binary search worksnormally without sorting the elementsfirst.Each comparison fails to
+reduce half of the search interval and drops only one element.Repeated halving fails to
+reach logarithmic complexity andremains O(n).",2317.71
+Q02_SY036,tesseract,preprocessed,"Binary search works normally without sorting the elements first. Each comparison fails to
+reduce half of the search Interval and drops only one element. Repeated halving fails to
+reach logarithmic complexity and remains O(n).",1071.433
+Q02_SY036,tesseract,raw,"Binary search works normally without sorting the elements first. Each comparison fails to
+reduce half of the search interval and drops only one element. Repeated halving fails to
+reach logarithmic complexity and remains O(n).",1192.313
+Q02_SY037,rapidocr,preprocessed,Normalisation removes redurdancy from a reiationai shema to dvoid aromalies.,1478.693
+Q02_SY037,rapidocr,raw,Normalisation removes redundancy from a relational schema to avoid anomalies.,1715.199
+Q02_SY037,tesseract,preprocessed,"¢
+Normafisation removes redundancy from a relational schema to avoid anomalies.                     ‘",414.45
+Q02_SY037,tesseract,raw,"oe oe ve
+8 oo ee Re (ee ca
+oe ee
+- oe ‘ar oo .  ae  Ss
+poe eet a oe eo — - =
+races oe from aes pe Des oe — - |
+Soe oo fr — a a
+eer  ae oo us      ease ee  ans oe   a eo oe oe a 2
+“7 a    a  oo oe —
+ee ee So   se a _ a)
+oe  J   oe _ . :
+1g   Abies:     Cee pees     vin oo ae oe ear   ia a a @ oe S /
+:    ene  vee oe a | oo e a
+oe    i  penises ee a. oe Pe — oS :
+AN REES ee oe oe one eat oo oe es eR?
+ee  ats fo   ee fa - oo ee ie oe 8 .   :
+Sete  eae    oe Beas rs a ee eee eS  - one oe ee  Lee
+oe   a   Bas ee oe Poe   oe a — :
+:    es  ene ! ee os ae S oF oe fee oo ee
+ae oe ee a re a =
+— 8 oo — — ]
+hee  ey oe a : — nes ee ee ) -
+She   ee nee a oe oe 2 a
+X   ee ee Ae  ae oes Co — oe ees ee - c
+woe    ee ed Ao ae So ee oo  :  oe a
+ee yee oS oe oe a
+Lo  — -
+Ss    ee eos oe a eae  ee  Cees eo  ee oo oO :
+:     ee     5  oo Bae oe eae  oe ae Ses coe
+oO ee one es _ oe oo. :
+2  oe 8 a ee  ee
+eee    oo oe oe oS a : ee -
+:     Se oS  oo ae ]
+— oe a oe
+ee     s - a Le So",9261.166
+Q02_SY038,rapidocr,preprocessed,The treaty of Versaliies was signed in 1919 after the war ended.,1401.343
+Q02_SY038,rapidocr,raw,The treaty of Versailles was signed in 1919 after the war ended.,1386.369
+Q02_SY038,tesseract,preprocessed,":                                    {
+The treaty of Versaitles was signed in 1919 after the war ended.
+5",408.348
+Q02_SY038,tesseract,raw,"ao oe Ce ee es see
+— 8 ced oe :
+=  oo Sony _ a
+2 oe ee ke oe Ses  Bhat a ee Pe ee  oe
+ee ae o Se oe eee wa ee ee aS ee /
+a Pe 919 Ce .
+es Ce wiles was Hal gned Meee _ .
+ee Bes of ' és a aS Bees ue ae ae oo 2
+oe   > treaty of ee ee SS
+eee  The |  Rap ren   ese & ee ee ee oe ees ees eae oo ee a a |
+ee oe ce i = a a. 8
+aes   ee Ses os — ee ae ae  oe: ae  oe oo
+ee ae — a
+es  - ee a a . — a
+ee   ee we PEGS es ee ee ae ee  oe  ee oe co oe -
+:     oe Se Sees oo : Noes oo ees ee oo.   -
+ee Bee — — i oo cS :
+es ee oe ee a
+ee   Seo es. Dae ote oe are et oe Loe ee oe i —
+eee   So ae ee oo bas oo  een oe oe oo oo :
+ee Bee Cee es oo  Sa Se ey — a a
+ee oe ee a. oo.
+Ce 2. 8 ee ee a
+_ - 0 a a. oe
+a 8 ae a. oa ee
+cee eee Sa ee ee oe So ee oe Meer Lee a  :
+ee Soe ee ee  :
+Cee       J oe ee a hes oe ce
+‘    Sees [ee Sean oe eee — Pee
+Cee oS roe oe oe oe A oe :
+:    ee ee oe oe vo  oo   oe
+coe          Rees  me es ee  oe ee Ce
+ee See ras ae oe coe cng ee oe ee Sen: ee oS oe see
+oe ee Be.  Tee ae ee a =  :
+Se ee ee : oo :
+apse  z    meee  ee ees es a :
+EA le oe   oe    eee Uae oie oe oe
+Cees Cee : Be ee",13523.927
+Q02_SY039,rapidocr,preprocessed,Water bois at one hundred degrees Ceisius at sea levei pressure.,1491.052
+Q02_SY039,rapidocr,raw,Water boils at one hundred degrees Celsius at sea level pressure.,1344.531
+Q02_SY039,tesseract,preprocessed,Water boils at one hundred degrees Celsius at sea level pressure.,526.808
+Q02_SY039,tesseract,raw,"Water boil       2 ee oe ee
+ee aie oe ee a se ee
+See ee oo a
+| i eo
+ROPE a ean ea De ce as eee So Ge Oe esa ee a) 4        :
+:       :   OG Ge ee          :
+:       :        a    Se a ene ee oe)    re     .
+‘    eee Ce oe ee
+:      Fe Sone
+a oS   :     :
+eee ee a rrrr——i   :      j
+=      Se ee ee ee    :
+oo rrrr””—‘“_
+oo _ a ee",4532.79
+Q02_SY040,rapidocr,preprocessed,The Industrial Revoiution mechanized textile manufacturing across Britain.,1540.045
+Q02_SY040,rapidocr,raw,The Industrial Revolution mechanized textile manufacturing acrossBritain.,1567.944
+Q02_SY040,tesseract,preprocessed,The Industrial Revolution mechanized textile manufacturing across Britain.,505.808
+Q02_SY040,tesseract,raw,"ga cee ae oe :  |     |
+ea: oe  oe oo
+- : acti ce —    ee            :
+pase oe   for oe e . :
+ry ae a oe  iS    :
+iy aes a oo oe oe) ;
+Peet te ae e ee      asians a oe Hepat oe : . |  :   |
+Stee ci    oe :   :    |
+ay eG 4   oe oe i  .
+ee revels —    |
+Dis saa ee oe ee = ae oe oo .   :
+es  a — a oS oe ae = — - :
+. a. - oo
+y   2 - :
+:       i    :   ae 8 — a _ | L :
+‘               ee     =   ee  aS ee a oe ook coe -
+ae     z  a i oo  ee 2 a a
+se ee -_
+Lo — ne a. 2 oo
+a o a 8
+oS  : ce Se i",7780.606

@@ -120,9 +120,12 @@ def _parse_binary_concept_map(
 
 
 def _read_csv_with_columns(
-    path: Path, expected_columns: tuple[str, ...], label: str
+    path: Path,
+    expected_columns: tuple[str, ...],
+    label: str,
+    optional_tail_columns: tuple[str, ...] = (),
 ) -> list[dict[str, str]]:
-    """Read a UTF-8 CSV file and verify its exact ordered column header."""
+    """Read a UTF-8 CSV file and verify its ordered column header."""
     if not path.exists():
         raise SchemaValidationError(f"{label} file not found: {path}")
 
@@ -130,10 +133,13 @@ def _read_csv_with_columns(
         reader = csv.DictReader(handle)
         if reader.fieldnames is None:
             raise SchemaValidationError(f"{label} CSV is empty: {path}")
-        if tuple(reader.fieldnames) != expected_columns:
+        actual = tuple(reader.fieldnames)
+        allowed = {expected_columns}
+        for col in optional_tail_columns:
+            allowed.add(expected_columns + (col,))
+        if actual not in allowed:
             raise SchemaValidationError(
-                f"{label} columns {tuple(reader.fieldnames)} do not match "
-                f"expected contract {expected_columns}."
+                f"{label} columns {actual} do not match expected contract {expected_columns}."
             )
         rows = list(reader)
 
@@ -244,7 +250,12 @@ def load_and_validate_annotations(
     raw_images_dir: Path = RAW_IMAGES_DIR,
 ) -> list[dict[str, Any]]:
     """Load and validate annotations.csv against the shared dataset contract."""
-    rows = _read_csv_with_columns(path, ANNOTATIONS_COLUMNS, "annotations")
+    rows = _read_csv_with_columns(
+        path,
+        ANNOTATIONS_COLUMNS,
+        "annotations",
+        optional_tail_columns=("concept_labels_2_json",),
+    )
     seen_sample_ids: set[str] = set()
     validated: list[dict[str, Any]] = []
 
@@ -304,21 +315,31 @@ def load_and_validate_annotations(
             expected_concepts=expected_concepts,
             allow_empty=False,
         )
+        concept_labels_2 = None
+        if "concept_labels_2_json" in row and str(row["concept_labels_2_json"]).strip():
+            concept_labels_2 = _parse_binary_concept_map(
+                row["concept_labels_2_json"],
+                "concept_labels_2_json",
+                ctx,
+                expected_concepts=expected_concepts,
+                allow_empty=False,
+            )
 
-        validated.append(
-            {
-                "sample_id": sample_id,
-                "question_id": qid,
-                "split": split,
-                "image_path": image_path,
-                "answer_category": category,
-                "gt_text": gt_text,
-                "human_score_1": s1,
-                "human_score_2": s2,
-                "human_score_norm": score_norm,
-                "concept_labels": concept_labels,
-            }
-        )
+        record = {
+            "sample_id": sample_id,
+            "question_id": qid,
+            "split": split,
+            "image_path": image_path,
+            "answer_category": category,
+            "gt_text": gt_text,
+            "human_score_1": s1,
+            "human_score_2": s2,
+            "human_score_norm": score_norm,
+            "concept_labels": concept_labels,
+        }
+        if concept_labels_2 is not None:
+            record["concept_labels_2"] = concept_labels_2
+        validated.append(record)
 
     return validated
 

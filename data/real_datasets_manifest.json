@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-12-06T10:35:09+00:00",
+  "iam": {
+    "source": "Teklia/IAM-line (validation.parquet)",
+    "license": "IAM Handwriting Database (non-commercial research/educational)",
+    "total_available_rows": 976,
+    "selected_rows": 60,
+    "dev_rows": 12,
+    "test_rows": 48,
+    "annotations": "/home/abrhame/projects/scriptmark/data/real_ocr/annotations.csv",
+    "parquet_sha256": "2d197f94c94fe27a8279a3c4e79e3f84cff7afdff2cf617110976595962f6fab"
+  },
+  "mohler": {
+    "source": "nkazi/MohlerASAG (data/raw-oe-00001.parquet)",
+    "license": "CC-BY-4.0",
+    "questions": 81,
+    "dev_questions": 21,
+    "test_questions": 60,
+    "total_rows": 2273,
+    "dev_rows": 589,
+    "test_rows": 1684,
+    "annotations": "/home/abrhame/projects/scriptmark/data/real_asag/annotations.csv",
+    "parquet_sha256": "6b120a31aac6eb69e5922b954f8dfc27846177394b8d8e6a7590b5741b19cc7c"
+  }
+}
